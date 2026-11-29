@@ -9,7 +9,20 @@
     "geom:bbox":"16.80638,45.9477,16.80638,45.9477",
     "geom:latitude":45.9477,
     "geom:longitude":16.80638,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"11049416",
+    "gn:asciiname":"Prekobrdo",
+    "gn:country_code":"HR",
+    "gn:dem":135,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510163,
+    "gn:latitude":45.9477,
+    "gn:longitude":16.80638,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Prekobrdo",
     "gn:population":93,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684753 (Bjelovarsko-bilogorska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510163: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510163"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030257,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Prekobrdo",
     "wof:parent_id":85684753,
     "wof:placetype":"locality",

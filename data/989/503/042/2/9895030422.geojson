@@ -9,7 +9,20 @@
     "geom:bbox":"14.62739,45.58453,14.62739,45.58453",
     "geom:latitude":45.58453,
     "geom:longitude":14.62739,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"3202931",
+    "gn:asciiname":"Prhutova Draga",
+    "gn:country_code":"HR",
+    "gn:dem":805,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510335,
+    "gn:latitude":45.58453,
+    "gn:longitude":14.62739,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Prhutova Draga",
     "gn:population":1,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684789 (Primorsko-goranska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510335: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510335"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030422,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Prhutova Draga",
     "wof:parent_id":85684789,
     "wof:placetype":"locality",

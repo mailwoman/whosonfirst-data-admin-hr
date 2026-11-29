@@ -9,6 +9,18 @@
     "geom:bbox":"13.85028,45.26288,13.85028,45.26288",
     "geom:latitude":45.26288,
     "geom:longitude":13.85028,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Skrapi",
+    "gn:country_code":"HR",
+    "gn:dem":390,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12047495,
+    "gn:latitude":45.26288,
+    "gn:longitude":13.85028,
+    "gn:modification_date":"2019-05-31",
+    "gn:name":"\u0160krapi",
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85684829 (Istarska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12047495: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12047495"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895028968,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"\u0160krapi",
     "wof:parent_id":85684829,
     "wof:placetype":"locality",

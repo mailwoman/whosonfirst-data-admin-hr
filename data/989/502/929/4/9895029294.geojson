@@ -9,7 +9,20 @@
     "geom:bbox":"16.05115,46.31186,16.05115,46.31186",
     "geom:latitude":46.31186,
     "geom:longitude":16.05115,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"11049301",
+    "gn:asciiname":"Rijeka Vocanska",
+    "gn:country_code":"HR",
+    "gn:dem":270,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12508871,
+    "gn:latitude":46.31186,
+    "gn:longitude":16.05115,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Rijeka Vo\u0107anska",
     "gn:population":189,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684835 (Vara\u017edinska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12508871: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12508871"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029294,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Rijeka Vo\u0107anska",
     "wof:parent_id":85684835,
     "wof:placetype":"locality",

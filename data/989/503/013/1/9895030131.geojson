@@ -9,7 +9,20 @@
     "geom:bbox":"15.8509,43.88782,15.8509,43.88782",
     "geom:latitude":43.88782,
     "geom:longitude":15.8509,
+    "gn:admin1_code":"13",
+    "gn:admin2_code":"11054521",
+    "gn:asciiname":"Zdrapanj",
+    "gn:country_code":"HR",
+    "gn:dem":150,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12509966,
+    "gn:latitude":43.88782,
+    "gn:longitude":15.8509,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"\u017ddrapanj",
     "gn:population":21,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684755 (\u0160ibensko-kninska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509966: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509966"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030131,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"\u017ddrapanj",
     "wof:parent_id":85684755,
     "wof:placetype":"locality",

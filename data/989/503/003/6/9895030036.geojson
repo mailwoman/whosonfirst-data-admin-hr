@@ -9,7 +9,20 @@
     "geom:bbox":"14.29121,45.41573,14.29121,45.41573",
     "geom:latitude":45.41573,
     "geom:longitude":14.29121,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"11049443",
+    "gn:asciiname":"Mali Brgud",
+    "gn:country_code":"HR",
+    "gn:dem":338,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12509867,
+    "gn:latitude":45.41573,
+    "gn:longitude":14.29121,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Mali Brgud",
     "gn:population":130,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684789 (Primorsko-goranska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509867: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509867"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030036,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Mali Brgud",
     "wof:parent_id":85684789,
     "wof:placetype":"locality",

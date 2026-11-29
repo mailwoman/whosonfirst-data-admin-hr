@@ -9,7 +9,20 @@
     "geom:bbox":"15.77001,46.12528,15.77001,46.12528",
     "geom:latitude":46.12528,
     "geom:longitude":15.77001,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"11054900",
+    "gn:asciiname":"Cigrovec",
+    "gn:country_code":"HR",
+    "gn:dem":233,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12509273,
+    "gn:latitude":46.12528,
+    "gn:longitude":15.77001,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Cigrovec",
     "gn:population":360,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684813 (Krapinsko-zagorska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509273: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509273"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029552,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Cigrovec",
     "wof:parent_id":85684813,
     "wof:placetype":"locality",

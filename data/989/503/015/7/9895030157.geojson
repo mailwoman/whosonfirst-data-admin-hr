@@ -9,7 +9,20 @@
     "geom:bbox":"17.02258,43.39402,17.02258,43.39402",
     "geom:latitude":43.39402,
     "geom:longitude":17.02258,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"11054743",
+    "gn:asciiname":"Rastovac",
+    "gn:country_code":"HR",
+    "gn:dem":433,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12509992,
+    "gn:latitude":43.39402,
+    "gn:longitude":17.02258,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Rastovac",
     "gn:population":146,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684781 (Splitsko-dalmatinska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509992: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509992"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030157,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Rastovac",
     "wof:parent_id":85684781,
     "wof:placetype":"locality",

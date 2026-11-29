@@ -9,6 +9,17 @@
     "geom:bbox":"16.39808,43.33287,16.39808,43.33287",
     "geom:latitude":43.33287,
     "geom:longitude":16.39808,
+    "gn:asciiname":"Livka",
+    "gn:country_code":"HR",
+    "gn:dem":3,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12047475,
+    "gn:latitude":43.33287,
+    "gn:longitude":16.39808,
+    "gn:modification_date":"2019-05-30",
+    "gn:name":"Livka",
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -29,6 +40,11 @@
         {
             "citation":"The hierarchy of WOF region 85684785 (Inland waters of Croatia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12047475: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12047475"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +69,7 @@
         }
     ],
     "wof:id":9895028952,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Livka",
     "wof:parent_id":85684785,
     "wof:placetype":"locality",

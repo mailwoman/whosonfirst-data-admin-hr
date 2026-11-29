@@ -9,6 +9,18 @@
     "geom:bbox":"15.21095,44.25237,15.21095,44.25237",
     "geom:latitude":44.25237,
     "geom:longitude":15.21095,
+    "gn:admin1_code":"19",
+    "gn:asciiname":"Zukve",
+    "gn:country_code":"HR",
+    "gn:dem":6,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12047432,
+    "gn:latitude":44.25237,
+    "gn:longitude":15.21095,
+    "gn:modification_date":"2019-05-29",
+    "gn:name":"Zukve",
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85684807 (Zadarska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12047432: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12047432"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895028923,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Zukve",
     "wof:parent_id":85684807,
     "wof:placetype":"locality",

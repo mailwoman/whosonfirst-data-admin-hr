@@ -9,7 +9,20 @@
     "geom:bbox":"17.52512,43.00974,17.52512,43.00974",
     "geom:latitude":43.00974,
     "geom:longitude":17.52512,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"11054967",
+    "gn:asciiname":"Buk Vlaka",
+    "gn:country_code":"HR",
+    "gn:dem":2,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12508745,
+    "gn:latitude":43.00974,
+    "gn:longitude":17.52512,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Buk Vlaka",
     "gn:population":470,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684775 (Dubrovacko-neretvanska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12508745: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12508745"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029184,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Buk Vlaka",
     "wof:parent_id":85684775,
     "wof:placetype":"locality",

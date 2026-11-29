@@ -9,7 +9,20 @@
     "geom:bbox":"14.10125,45.18072,14.10125,45.18072",
     "geom:latitude":45.18072,
     "geom:longitude":14.10125,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"11054805",
+    "gn:asciiname":"Cambarelici",
+    "gn:country_code":"HR",
+    "gn:dem":130,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12509010,
+    "gn:latitude":45.18072,
+    "gn:longitude":14.10125,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"\u010cambareli\u0107i",
     "gn:population":145,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684829 (Istarska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509010: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509010"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029387,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"\u010cambareli\u0107i",
     "wof:parent_id":85684829,
     "wof:placetype":"locality",

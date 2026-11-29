@@ -9,7 +9,20 @@
     "geom:bbox":"13.93959,45.12277,13.93959,45.12277",
     "geom:latitude":45.12277,
     "geom:longitude":13.93959,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"11054829",
+    "gn:asciiname":"Zeci",
+    "gn:country_code":"HR",
+    "gn:dem":378,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510283,
+    "gn:latitude":45.12277,
+    "gn:longitude":13.93959,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Zeci",
     "gn:population":31,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684829 (Istarska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510283: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510283"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030371,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Zeci",
     "wof:parent_id":85684829,
     "wof:placetype":"locality",

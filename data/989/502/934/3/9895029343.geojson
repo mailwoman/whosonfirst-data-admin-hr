@@ -9,7 +9,20 @@
     "geom:bbox":"14.07291,45.39183,14.07291,45.39183",
     "geom:latitude":45.39183,
     "geom:longitude":14.07291,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"3202941",
+    "gn:asciiname":"Kompanj",
+    "gn:country_code":"HR",
+    "gn:dem":652,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12508954,
+    "gn:latitude":45.39183,
+    "gn:longitude":14.07291,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Kompanj",
     "gn:population":24,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684829 (Istarska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12508954: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12508954"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029343,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Kompanj",
     "wof:parent_id":85684829,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"15.71946,46.1145,15.71946,46.1145",
     "geom:latitude":46.1145,
     "geom:longitude":15.71946,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"11049009",
+    "gn:asciiname":"Donji Zbilj",
+    "gn:country_code":"HR",
+    "gn:dem":191,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12509951,
+    "gn:latitude":46.1145,
+    "gn:longitude":15.71946,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Donji Zbilj",
     "gn:population":104,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684813 (Krapinsko-zagorska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509951: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509951"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030116,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Donji Zbilj",
     "wof:parent_id":85684813,
     "wof:placetype":"locality",

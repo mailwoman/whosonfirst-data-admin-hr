@@ -9,6 +9,18 @@
     "geom:bbox":"14.08422,45.3179,14.08422,45.3179",
     "geom:latitude":45.3179,
     "geom:longitude":14.08422,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Kosovija",
+    "gn:country_code":"HR",
+    "gn:dem":313,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12047491,
+    "gn:latitude":45.3179,
+    "gn:longitude":14.08422,
+    "gn:modification_date":"2019-05-31",
+    "gn:name":"Kosovija",
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85684829 (Istarska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12047491: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12047491"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895028964,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Kosovija",
     "wof:parent_id":85684829,
     "wof:placetype":"locality",

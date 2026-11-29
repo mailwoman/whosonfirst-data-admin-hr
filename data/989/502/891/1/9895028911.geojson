@@ -9,6 +9,17 @@
     "geom:bbox":"15.4429,43.86482,15.4429,43.86482",
     "geom:latitude":43.86482,
     "geom:longitude":15.4429,
+    "gn:asciiname":"Matuskovica",
+    "gn:country_code":"HR",
+    "gn:dem":-1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12047407,
+    "gn:latitude":43.86482,
+    "gn:longitude":15.4429,
+    "gn:modification_date":"2019-05-29",
+    "gn:name":"Matu\u0161kovica",
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -29,6 +40,11 @@
         {
             "citation":"The hierarchy of WOF region 85684785 (Inland waters of Croatia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12047407: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12047407"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +69,7 @@
         }
     ],
     "wof:id":9895028911,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Matu\u0161kovica",
     "wof:parent_id":85684785,
     "wof:placetype":"locality",

@@ -9,7 +9,21 @@
     "geom:bbox":"14.293,45.3765,14.293,45.3765",
     "geom:latitude":45.3765,
     "geom:longitude":14.293,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"11049443",
+    "gn:asciiname":"Kuceli-gornji",
+    "gn:country_code":"HR",
+    "gn:dem":321,
+    "gn:elevation":444,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12508753,
+    "gn:latitude":45.3765,
+    "gn:longitude":14.293,
+    "gn:modification_date":"2023-07-21",
+    "gn:name":"Ku\u0107eli-gornji",
     "gn:population":453,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +44,11 @@
         {
             "citation":"The hierarchy of WOF region 85684789 (Primorsko-goranska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12508753: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12508753"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +73,7 @@
         }
     ],
     "wof:id":9895029192,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Ku\u0107eli-gornji",
     "wof:parent_id":85684789,
     "wof:placetype":"locality",

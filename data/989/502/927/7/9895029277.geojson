@@ -9,7 +9,20 @@
     "geom:bbox":"16.38864,46.18506,16.38864,46.18506",
     "geom:latitude":46.18506,
     "geom:longitude":16.38864,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"11049316",
+    "gn:asciiname":"Crnile",
+    "gn:country_code":"HR",
+    "gn:dem":170,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12508843,
+    "gn:latitude":46.18506,
+    "gn:longitude":16.38864,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"\u010crnile",
     "gn:population":133,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684835 (Vara\u017edinska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12508843: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12508843"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029277,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"\u010crnile",
     "wof:parent_id":85684835,
     "wof:placetype":"locality",

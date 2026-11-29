@@ -9,6 +9,19 @@
     "geom:bbox":"14.92242,45.08814,14.92242,45.08814",
     "geom:latitude":45.08814,
     "geom:longitude":14.92242,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"11049447",
+    "gn:asciiname":"Zabukovac",
+    "gn:country_code":"HR",
+    "gn:dem":916,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12514223,
+    "gn:latitude":45.08814,
+    "gn:longitude":14.92242,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Zabukovac",
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85684789 (Primorsko-goranska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12514223: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12514223"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895030752,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Zabukovac",
     "wof:parent_id":85684789,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"15.99055,43.51824,15.99055,43.51824",
     "geom:latitude":43.51824,
     "geom:longitude":15.99055,
+    "gn:admin1_code":"13",
+    "gn:asciiname":"Kalebova Luka",
+    "gn:country_code":"HR",
+    "gn:dem":12,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12047533,
+    "gn:latitude":43.51824,
+    "gn:longitude":15.99055,
+    "gn:modification_date":"2019-06-01",
+    "gn:name":"Kalebova Luka",
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85684755 (\u0160ibensko-kninska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12047533: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12047533"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895029002,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Kalebova Luka",
     "wof:parent_id":85684755,
     "wof:placetype":"locality",

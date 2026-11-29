@@ -9,7 +9,20 @@
     "geom:bbox":"16.49458,46.0618,16.49458,46.0618",
     "geom:latitude":46.0618,
     "geom:longitude":16.49458,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"11049395",
+    "gn:asciiname":"Brdo Orehovecko",
+    "gn:country_code":"HR",
+    "gn:dem":164,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12509633,
+    "gn:latitude":46.0618,
+    "gn:longitude":16.49458,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Brdo Orehove\u010dko",
     "gn:population":42,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684799 (Koprivnicko-kri\u017eevacka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509633: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509633"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029857,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Brdo Orehove\u010dko",
     "wof:parent_id":85684799,
     "wof:placetype":"locality",

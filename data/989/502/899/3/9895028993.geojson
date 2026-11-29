@@ -9,6 +9,18 @@
     "geom:bbox":"14.71277,45.19869,14.71277,45.19869",
     "geom:latitude":45.19869,
     "geom:longitude":14.71277,
+    "gn:admin1_code":"12",
+    "gn:asciiname":"Dolinci",
+    "gn:country_code":"HR",
+    "gn:dem":135,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12047524,
+    "gn:latitude":45.19869,
+    "gn:longitude":14.71277,
+    "gn:modification_date":"2019-06-01",
+    "gn:name":"Dolinci",
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85684789 (Primorsko-goranska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12047524: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12047524"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895028993,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Dolinci",
     "wof:parent_id":85684789,
     "wof:placetype":"locality",

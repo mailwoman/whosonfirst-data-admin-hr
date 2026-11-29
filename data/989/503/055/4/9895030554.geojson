@@ -9,7 +9,20 @@
     "geom:bbox":"16.17659,43.0282,16.17659,43.0282",
     "geom:latitude":43.0282,
     "geom:longitude":16.17659,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"3187684",
+    "gn:asciiname":"Marinje Zemlje",
+    "gn:country_code":"HR",
+    "gn:dem":124,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510499,
+    "gn:latitude":43.0282,
+    "gn:longitude":16.17659,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Marinje Zemlje",
     "gn:population":52,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684781 (Splitsko-dalmatinska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510499: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510499"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030554,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Marinje Zemlje",
     "wof:parent_id":85684781,
     "wof:placetype":"locality",

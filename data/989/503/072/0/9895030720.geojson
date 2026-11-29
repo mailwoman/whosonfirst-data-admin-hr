@@ -9,6 +9,19 @@
     "geom:bbox":"14.02669,45.44686,14.02669,45.44686",
     "geom:latitude":45.44686,
     "geom:longitude":14.02669,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"11129787",
+    "gn:asciiname":"Kropinjak",
+    "gn:country_code":"HR",
+    "gn:dem":675,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12514182,
+    "gn:latitude":45.44686,
+    "gn:longitude":14.02669,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Kropinjak",
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85684829 (Istarska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12514182: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12514182"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895030720,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Kropinjak",
     "wof:parent_id":85684829,
     "wof:placetype":"locality",

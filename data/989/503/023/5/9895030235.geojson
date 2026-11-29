@@ -9,7 +9,20 @@
     "geom:bbox":"15.7376,45.36185,15.7376,45.36185",
     "geom:latitude":45.36185,
     "geom:longitude":15.7376,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"3187450",
+    "gn:asciiname":"Gacesa Selo",
+    "gn:country_code":"HR",
+    "gn:dem":181,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510099,
+    "gn:latitude":45.36185,
+    "gn:longitude":15.7376,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Ga\u010de\u0161a Selo",
     "gn:population":28,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684819 (Karlovacka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510099: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510099"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030235,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Ga\u010de\u0161a Selo",
     "wof:parent_id":85684819,
     "wof:placetype":"locality",

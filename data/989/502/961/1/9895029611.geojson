@@ -9,7 +9,20 @@
     "geom:bbox":"16.21301,45.93192,16.21301,45.93192",
     "geom:latitude":45.93192,
     "geom:longitude":16.21301,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"3186602",
+    "gn:asciiname":"Suhodol Zelinski",
+    "gn:country_code":"HR",
+    "gn:dem":196,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12509336,
+    "gn:latitude":45.93192,
+    "gn:longitude":16.21301,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Suhodol Zelinski",
     "gn:population":103,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684765 (Zagrebacka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509336: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509336"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029611,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Suhodol Zelinski",
     "wof:parent_id":85684765,
     "wof:placetype":"locality",

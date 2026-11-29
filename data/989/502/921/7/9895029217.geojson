@@ -9,7 +9,20 @@
     "geom:bbox":"15.95166,46.10197,15.95166,46.10197",
     "geom:latitude":46.10197,
     "geom:longitude":15.95166,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"11049007",
+    "gn:asciiname":"Vojnic-Breg",
+    "gn:country_code":"HR",
+    "gn:dem":244,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12508779,
+    "gn:latitude":46.10197,
+    "gn:longitude":15.95166,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Vojni\u0107-Breg",
     "gn:population":120,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684813 (Krapinsko-zagorska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12508779: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12508779"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029217,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Vojni\u0107-Breg",
     "wof:parent_id":85684813,
     "wof:placetype":"locality",

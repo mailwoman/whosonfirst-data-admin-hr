@@ -9,7 +9,20 @@
     "geom:bbox":"16.03303,45.31068,16.03303,45.31068",
     "geom:latitude":45.31068,
     "geom:longitude":16.03303,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"3200597",
+    "gn:asciiname":"Skela",
+    "gn:country_code":"HR",
+    "gn:dem":165,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12509091,
+    "gn:latitude":45.31068,
+    "gn:longitude":16.03303,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Skela",
     "gn:population":33,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684769 (Sisacko-moslavacka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509091: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509091"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029436,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Skela",
     "wof:parent_id":85684769,
     "wof:placetype":"locality",

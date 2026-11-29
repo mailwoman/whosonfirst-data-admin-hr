@@ -9,6 +9,19 @@
     "geom:bbox":"18.57311,45.74932,18.57311,45.74932",
     "geom:latitude":45.74932,
     "geom:longitude":18.57311,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"11054474",
+    "gn:asciiname":"Sudaraz",
+    "gn:country_code":"HR",
+    "gn:dem":96,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12514217,
+    "gn:latitude":45.74932,
+    "gn:longitude":18.57311,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Sudara\u017e",
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85684805 (Osjecko-baranjska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12514217: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12514217"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895030746,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Sudara\u017e",
     "wof:parent_id":85684805,
     "wof:placetype":"locality",

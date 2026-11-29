@@ -9,7 +9,20 @@
     "geom:bbox":"16.13105,46.31478,16.13105,46.31478",
     "geom:latitude":46.31478,
     "geom:longitude":16.13105,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"11049320",
+    "gn:asciiname":"Pescenica Vinicka",
+    "gn:country_code":"HR",
+    "gn:dem":214,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12508864,
+    "gn:latitude":46.31478,
+    "gn:longitude":16.13105,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Pe\u0161\u0107enica Vini\u010dka",
     "gn:population":108,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684835 (Vara\u017edinska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12508864: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12508864"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029290,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Pe\u0161\u0107enica Vini\u010dka",
     "wof:parent_id":85684835,
     "wof:placetype":"locality",

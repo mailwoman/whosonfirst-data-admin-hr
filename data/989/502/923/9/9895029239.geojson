@@ -9,7 +9,20 @@
     "geom:bbox":"16.31767,46.17528,16.31767,46.17528",
     "geom:latitude":46.17528,
     "geom:longitude":16.31767,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"3194366",
+    "gn:asciiname":"Krc",
+    "gn:country_code":"HR",
+    "gn:dem":167,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12508801,
+    "gn:latitude":46.17528,
+    "gn:longitude":16.31767,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Kr\u010d",
     "gn:population":373,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684835 (Vara\u017edinska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12508801: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12508801"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029239,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Kr\u010d",
     "wof:parent_id":85684835,
     "wof:placetype":"locality",

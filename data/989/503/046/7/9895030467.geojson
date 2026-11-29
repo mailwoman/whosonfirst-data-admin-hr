@@ -9,7 +9,20 @@
     "geom:bbox":"13.84289,45.09598,13.84289,45.09598",
     "geom:latitude":45.09598,
     "geom:longitude":13.84289,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"11054820",
+    "gn:asciiname":"Salambati",
+    "gn:country_code":"HR",
+    "gn:dem":293,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510394,
+    "gn:latitude":45.09598,
+    "gn:longitude":13.84289,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Salambati",
     "gn:population":27,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684829 (Istarska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510394: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510394"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030467,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Salambati",
     "wof:parent_id":85684829,
     "wof:placetype":"locality",

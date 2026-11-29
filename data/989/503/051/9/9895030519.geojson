@@ -9,7 +9,20 @@
     "geom:bbox":"13.73572,45.32342,13.73572,45.32342",
     "geom:latitude":45.32342,
     "geom:longitude":13.73572,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"11054825",
+    "gn:asciiname":"Danci",
+    "gn:country_code":"HR",
+    "gn:dem":277,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510461,
+    "gn:latitude":45.32342,
+    "gn:longitude":13.73572,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Danci",
     "gn:population":17,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684829 (Istarska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510461: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510461"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030519,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Danci",
     "wof:parent_id":85684829,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"15.12931,45.42188,15.12931,45.42188",
     "geom:latitude":45.42188,
     "geom:longitude":15.12931,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"3187256",
+    "gn:asciiname":"Podvucnik",
+    "gn:country_code":"HR",
+    "gn:dem":278,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12514238,
+    "gn:latitude":45.42188,
+    "gn:longitude":15.12931,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Podvu\u010dnik",
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85684789 (Primorsko-goranska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12514238: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12514238"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895030767,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Podvu\u010dnik",
     "wof:parent_id":85684789,
     "wof:placetype":"locality",

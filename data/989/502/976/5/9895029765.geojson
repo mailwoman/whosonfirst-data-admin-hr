@@ -9,7 +9,20 @@
     "geom:bbox":"15.8364,46.17147,15.8364,46.17147",
     "geom:latitude":46.17147,
     "geom:longitude":15.8364,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"11049195",
+    "gn:asciiname":"Benkovec Petrovski",
+    "gn:country_code":"HR",
+    "gn:dem":404,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12509535,
+    "gn:latitude":46.17147,
+    "gn:longitude":15.8364,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Benkovec Petrovski",
     "gn:population":116,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684813 (Krapinsko-zagorska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509535: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509535"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029765,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Benkovec Petrovski",
     "wof:parent_id":85684813,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"18.01215,45.60581,18.01215,45.60581",
     "geom:latitude":45.60581,
     "geom:longitude":18.01215,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"11049471",
+    "gn:asciiname":"Zokov Gaj",
+    "gn:country_code":"HR",
+    "gn:dem":97,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510314,
+    "gn:latitude":45.60581,
+    "gn:longitude":18.01215,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Zokov Gaj",
     "gn:population":83,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684793 (Viroviticko-podravska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510314: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510314"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030402,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Zokov Gaj",
     "wof:parent_id":85684793,
     "wof:placetype":"locality",

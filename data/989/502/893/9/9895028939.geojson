@@ -9,6 +9,18 @@
     "geom:bbox":"16.95751,43.15153,16.95751,43.15153",
     "geom:latitude":43.15153,
     "geom:longitude":16.95751,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Virak",
+    "gn:country_code":"HR",
+    "gn:dem":-3,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12047457,
+    "gn:latitude":43.15153,
+    "gn:longitude":16.95751,
+    "gn:modification_date":"2019-05-30",
+    "gn:name":"Virak",
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85684785 (Inland waters of Croatia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12047457: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12047457"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895028939,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Virak",
     "wof:parent_id":85684785,
     "wof:placetype":"locality",

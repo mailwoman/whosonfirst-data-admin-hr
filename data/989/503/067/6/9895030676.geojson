@@ -9,7 +9,20 @@
     "geom:bbox":"15.38263,45.56723,15.38263,45.56723",
     "geom:latitude":45.56723,
     "geom:longitude":15.38263,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"11049279",
+    "gn:asciiname":"Gornja Stranica",
+    "gn:country_code":"HR",
+    "gn:dem":271,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510636,
+    "gn:latitude":45.56723,
+    "gn:longitude":15.38263,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Gornja Stranica",
     "gn:population":5,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684819 (Karlovacka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510636: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510636"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030676,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Gornja Stranica",
     "wof:parent_id":85684819,
     "wof:placetype":"locality",

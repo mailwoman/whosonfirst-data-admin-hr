@@ -9,7 +9,20 @@
     "geom:bbox":"15.95306,46.23499,15.95306,46.23499",
     "geom:latitude":46.23499,
     "geom:longitude":15.95306,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"11049296",
+    "gn:asciiname":"Sinkovica Bednjanska",
+    "gn:country_code":"HR",
+    "gn:dem":257,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510254,
+    "gn:latitude":46.23499,
+    "gn:longitude":15.95306,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"\u0160inkovica Bednjanska",
     "gn:population":87,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684835 (Vara\u017edinska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510254: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510254"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030342,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"\u0160inkovica Bednjanska",
     "wof:parent_id":85684835,
     "wof:placetype":"locality",

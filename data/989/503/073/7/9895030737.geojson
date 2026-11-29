@@ -9,6 +9,19 @@
     "geom:bbox":"15.3226,45.71481,15.3226,45.71481",
     "geom:latitude":45.71481,
     "geom:longitude":15.3226,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"3193753",
+    "gn:asciiname":"Kamenci",
+    "gn:country_code":"HR",
+    "gn:dem":507,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12514204,
+    "gn:latitude":45.71481,
+    "gn:longitude":15.3226,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Kamenci",
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85684819 (Karlovacka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12514204: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12514204"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895030737,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Kamenci",
     "wof:parent_id":85684819,
     "wof:placetype":"locality",

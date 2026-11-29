@@ -9,7 +9,20 @@
     "geom:bbox":"15.47748,45.77367,15.47748,45.77367",
     "geom:latitude":45.77367,
     "geom:longitude":15.47748,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"11049006",
+    "gn:asciiname":"Javor",
+    "gn:country_code":"HR",
+    "gn:dem":536,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510494,
+    "gn:latitude":45.77367,
+    "gn:longitude":15.47748,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Javor",
     "gn:population":7,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684765 (Zagrebacka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510494: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510494"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030550,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Javor",
     "wof:parent_id":85684765,
     "wof:placetype":"locality",

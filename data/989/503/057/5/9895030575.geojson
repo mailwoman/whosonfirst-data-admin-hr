@@ -9,7 +9,20 @@
     "geom:bbox":"13.87187,44.84096,13.87187,44.84096",
     "geom:latitude":44.84096,
     "geom:longitude":13.87187,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"11054809",
+    "gn:asciiname":"Valbonasa",
+    "gn:country_code":"HR",
+    "gn:dem":19,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510524,
+    "gn:latitude":44.84096,
+    "gn:longitude":13.87187,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Valbona\u0161a",
     "gn:population":51,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684829 (Istarska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510524: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510524"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030575,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Valbona\u0161a",
     "wof:parent_id":85684829,
     "wof:placetype":"locality",

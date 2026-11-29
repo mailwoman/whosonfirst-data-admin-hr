@@ -9,7 +9,20 @@
     "geom:bbox":"15.43621,45.34694,15.43621,45.34694",
     "geom:latitude":45.34694,
     "geom:longitude":15.43621,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"11049270",
+    "gn:asciiname":"Petrunici",
+    "gn:country_code":"HR",
+    "gn:dem":220,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510473,
+    "gn:latitude":45.34694,
+    "gn:longitude":15.43621,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Petruni\u0107i",
     "gn:population":21,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684819 (Karlovacka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510473: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510473"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030530,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Petruni\u0107i",
     "wof:parent_id":85684819,
     "wof:placetype":"locality",

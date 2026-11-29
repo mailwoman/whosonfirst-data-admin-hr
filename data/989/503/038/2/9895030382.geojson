@@ -9,7 +9,20 @@
     "geom:bbox":"14.73069,45.37899,14.73069,45.37899",
     "geom:latitude":45.37899,
     "geom:longitude":14.73069,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"11049439",
+    "gn:asciiname":"Lazac Lokvarski",
+    "gn:country_code":"HR",
+    "gn:dem":788,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510294,
+    "gn:latitude":45.37899,
+    "gn:longitude":14.73069,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Lazac Lokvarski",
     "gn:population":18,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684789 (Primorsko-goranska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510294: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510294"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030382,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Lazac Lokvarski",
     "wof:parent_id":85684789,
     "wof:placetype":"locality",

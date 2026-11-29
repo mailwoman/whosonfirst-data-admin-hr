@@ -9,7 +9,20 @@
     "geom:bbox":"16.76388,45.52103,16.76388,45.52103",
     "geom:latitude":45.52103,
     "geom:longitude":16.76388,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"3196862",
+    "gn:asciiname":"Kletiste",
+    "gn:country_code":"HR",
+    "gn:dem":150,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12509100,
+    "gn:latitude":45.52103,
+    "gn:longitude":16.76388,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Kleti\u0161te",
     "gn:population":106,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684769 (Sisacko-moslavacka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509100: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509100"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029442,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Kleti\u0161te",
     "wof:parent_id":85684769,
     "wof:placetype":"locality",

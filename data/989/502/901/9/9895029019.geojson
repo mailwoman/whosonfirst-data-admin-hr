@@ -9,6 +9,19 @@
     "geom:bbox":"15.3493,43.93503,15.3493,43.93503",
     "geom:latitude":43.93503,
     "geom:longitude":15.3493,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"11054333",
+    "gn:asciiname":"Sveti Ante",
+    "gn:country_code":"HR",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12070010,
+    "gn:latitude":43.93503,
+    "gn:longitude":15.3493,
+    "gn:modification_date":"2023-03-25",
+    "gn:name":"Sveti Ante",
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85684807 (Zadarska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12070010: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12070010"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895029019,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Sveti Ante",
     "wof:parent_id":85684807,
     "wof:placetype":"locality",

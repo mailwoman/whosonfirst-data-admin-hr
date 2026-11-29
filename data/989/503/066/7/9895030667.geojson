@@ -9,7 +9,20 @@
     "geom:bbox":"16.1021,44.14128,16.1021,44.14128",
     "geom:latitude":44.14128,
     "geom:longitude":16.1021,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"11054319",
+    "gn:asciiname":"Pribudic",
+    "gn:country_code":"HR",
+    "gn:dem":489,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510623,
+    "gn:latitude":44.14128,
+    "gn:longitude":16.1021,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Pribudi\u0107",
     "gn:population":2,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684807 (Zadarska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510623: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510623"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030667,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Pribudi\u0107",
     "wof:parent_id":85684807,
     "wof:placetype":"locality",

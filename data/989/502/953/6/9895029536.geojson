@@ -9,7 +9,20 @@
     "geom:bbox":"15.52953,45.60786,15.52953,45.60786",
     "geom:latitude":45.60786,
     "geom:longitude":15.52953,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"3193753",
+    "gn:asciiname":"Trescerovac",
+    "gn:country_code":"HR",
+    "gn:dem":112,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12509257,
+    "gn:latitude":45.60786,
+    "gn:longitude":15.52953,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Tre\u0161\u0107erovac",
     "gn:population":18,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684819 (Karlovacka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509257: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509257"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029536,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Tre\u0161\u0107erovac",
     "wof:parent_id":85684819,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"15.36103,45.46992,15.36103,45.46992",
     "geom:latitude":45.46992,
     "geom:longitude":15.36103,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"11049276",
+    "gn:asciiname":"Srednje Prilisce",
+    "gn:country_code":"HR",
+    "gn:dem":186,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12509219,
+    "gn:latitude":45.46992,
+    "gn:longitude":15.36103,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Srednje Prili\u0161\u0107e",
     "gn:population":23,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684819 (Karlovacka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509219: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509219"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029498,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Srednje Prili\u0161\u0107e",
     "wof:parent_id":85684819,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"17.47843,45.74543,17.47843,45.74543",
     "geom:latitude":45.74543,
     "geom:longitude":17.47843,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"11049468",
+    "gn:asciiname":"Velika Trapinska",
+    "gn:country_code":"HR",
+    "gn:dem":147,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12509612,
+    "gn:latitude":45.74543,
+    "gn:longitude":17.47843,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Velika Trapinska",
     "gn:population":8,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684793 (Viroviticko-podravska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509612: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509612"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029837,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Velika Trapinska",
     "wof:parent_id":85684793,
     "wof:placetype":"locality",

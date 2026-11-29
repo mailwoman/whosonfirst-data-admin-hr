@@ -9,6 +9,19 @@
     "geom:bbox":"15.48992,45.70572,15.48992,45.70572",
     "geom:latitude":45.70572,
     "geom:longitude":15.48992,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"11049006",
+    "gn:asciiname":"Vlasic Brdo",
+    "gn:country_code":"HR",
+    "gn:dem":276,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12514249,
+    "gn:latitude":45.70572,
+    "gn:longitude":15.48992,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Vla\u0161i\u0107 Brdo",
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85684765 (Zagrebacka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12514249: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12514249"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895030776,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Vla\u0161i\u0107 Brdo",
     "wof:parent_id":85684765,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"16.01095,46.11257,16.01095,46.11257",
     "geom:latitude":46.11257,
     "geom:longitude":16.01095,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"11049193",
+    "gn:asciiname":"Sutinske Toplice",
+    "gn:country_code":"HR",
+    "gn:dem":253,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12514214,
+    "gn:latitude":46.11257,
+    "gn:longitude":16.01095,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Sutinske Toplice",
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85684813 (Krapinsko-zagorska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12514214: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12514214"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895030744,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Sutinske Toplice",
     "wof:parent_id":85684813,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"14.04268,45.37913,14.04268,45.37913",
     "geom:latitude":45.37913,
     "geom:longitude":14.04268,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"3202941",
+    "gn:asciiname":"Forcici",
+    "gn:country_code":"HR",
+    "gn:dem":274,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12047528,
+    "gn:latitude":45.37913,
+    "gn:longitude":14.04268,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"For\u010di\u0107i",
     "gn:population":17,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684829 (Istarska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12047528: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12047528"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895028997,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"For\u010di\u0107i",
     "wof:parent_id":85684829,
     "wof:placetype":"locality",

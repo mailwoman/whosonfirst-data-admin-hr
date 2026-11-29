@@ -9,7 +9,20 @@
     "geom:bbox":"13.67158,45.306,13.67158,45.306",
     "geom:latitude":45.306,
     "geom:longitude":13.67158,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"11054952",
+    "gn:asciiname":"Deklici",
+    "gn:country_code":"HR",
+    "gn:dem":212,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12509027,
+    "gn:latitude":45.306,
+    "gn:longitude":13.67158,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Dekli\u0107i",
     "gn:population":34,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684829 (Istarska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509027: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509027"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029402,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Dekli\u0107i",
     "wof:parent_id":85684829,
     "wof:placetype":"locality",

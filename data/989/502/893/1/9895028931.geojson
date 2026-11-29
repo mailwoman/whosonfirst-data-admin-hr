@@ -9,6 +9,18 @@
     "geom:bbox":"16.91573,43.11675,16.91573,43.11675",
     "geom:latitude":43.11675,
     "geom:longitude":16.91573,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Srhov Dolac",
+    "gn:country_code":"HR",
+    "gn:dem":7,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12047447,
+    "gn:latitude":43.11675,
+    "gn:longitude":16.91573,
+    "gn:modification_date":"2023-03-25",
+    "gn:name":"Srhov Dolac",
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85684781 (Splitsko-dalmatinska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12047447: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12047447"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895028931,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Srhov Dolac",
     "wof:parent_id":85684781,
     "wof:placetype":"locality",

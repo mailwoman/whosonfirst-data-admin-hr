@@ -9,7 +9,20 @@
     "geom:bbox":"15.76263,43.91608,15.76263,43.91608",
     "geom:latitude":43.91608,
     "geom:longitude":15.76263,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"11054378",
+    "gn:asciiname":"Morpolaca",
+    "gn:country_code":"HR",
+    "gn:dem":96,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510079,
+    "gn:latitude":43.91608,
+    "gn:longitude":15.76263,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Morpola\u010da",
     "gn:population":50,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684807 (Zadarska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510079: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510079"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030216,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Morpola\u010da",
     "wof:parent_id":85684807,
     "wof:placetype":"locality",

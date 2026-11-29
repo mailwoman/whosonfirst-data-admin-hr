@@ -9,7 +9,20 @@
     "geom:bbox":"14.08905,45.09167,14.08905,45.09167",
     "geom:latitude":45.09167,
     "geom:longitude":14.08905,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"11054816",
+    "gn:asciiname":"Sveti Bartol",
+    "gn:country_code":"HR",
+    "gn:dem":229,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12047499,
+    "gn:latitude":45.09167,
+    "gn:longitude":14.08905,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Sveti Bartol",
     "gn:population":265,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684829 (Istarska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12047499: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12047499"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895028972,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Sveti Bartol",
     "wof:parent_id":85684829,
     "wof:placetype":"locality",

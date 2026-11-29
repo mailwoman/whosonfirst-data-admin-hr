@@ -9,6 +9,19 @@
     "geom:bbox":"15.63156,45.2683,15.63156,45.2683",
     "geom:latitude":45.2683,
     "geom:longitude":15.63156,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"11049273",
+    "gn:asciiname":"Trupinjak",
+    "gn:country_code":"HR",
+    "gn:dem":184,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12514201,
+    "gn:latitude":45.2683,
+    "gn:longitude":15.63156,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Trupinjak",
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85684819 (Karlovacka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12514201: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12514201"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895030734,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Trupinjak",
     "wof:parent_id":85684819,
     "wof:placetype":"locality",

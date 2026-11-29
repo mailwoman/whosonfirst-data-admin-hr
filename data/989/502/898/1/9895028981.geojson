@@ -9,6 +9,18 @@
     "geom:bbox":"16.62023,43.45479,16.62023,43.45479",
     "geom:latitude":43.45479,
     "geom:longitude":16.62023,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Suhi Potok",
+    "gn:country_code":"HR",
+    "gn:dem":18,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12047512,
+    "gn:latitude":43.45479,
+    "gn:longitude":16.62023,
+    "gn:modification_date":"2019-06-01",
+    "gn:name":"Suhi Potok",
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85684781 (Splitsko-dalmatinska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12047512: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12047512"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895028981,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Suhi Potok",
     "wof:parent_id":85684781,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"13.89371,45.0752,13.89371,45.0752",
     "geom:latitude":45.0752,
     "geom:longitude":13.89371,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"11054820",
+    "gn:asciiname":"Pusti",
+    "gn:country_code":"HR",
+    "gn:dem":307,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510392,
+    "gn:latitude":45.0752,
+    "gn:longitude":13.89371,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Pusti",
     "gn:population":40,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684829 (Istarska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510392: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510392"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030465,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Pusti",
     "wof:parent_id":85684829,
     "wof:placetype":"locality",

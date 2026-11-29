@@ -9,7 +9,20 @@
     "geom:bbox":"17.15593,45.49056,17.15593,45.49056",
     "geom:latitude":45.49056,
     "geom:longitude":17.15593,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"3193705",
+    "gn:asciiname":"Veliki Banovac",
+    "gn:country_code":"HR",
+    "gn:dem":184,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510055,
+    "gn:latitude":45.49056,
+    "gn:longitude":17.15593,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Veliki Banovac",
     "gn:population":138,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684763 (Po\u017ee\u0161ko-slavonska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510055: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510055"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030194,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Veliki Banovac",
     "wof:parent_id":85684763,
     "wof:placetype":"locality",

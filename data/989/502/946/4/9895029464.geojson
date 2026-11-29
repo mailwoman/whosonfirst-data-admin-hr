@@ -9,7 +9,20 @@
     "geom:bbox":"16.42738,45.39294,16.42738,45.39294",
     "geom:latitude":45.39294,
     "geom:longitude":16.42738,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"11049233",
+    "gn:asciiname":"Blinjska Greda",
+    "gn:country_code":"HR",
+    "gn:dem":129,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12509138,
+    "gn:latitude":45.39294,
+    "gn:longitude":16.42738,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Blinjska Greda",
     "gn:population":18,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684769 (Sisacko-moslavacka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509138: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509138"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029464,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Blinjska Greda",
     "wof:parent_id":85684769,
     "wof:placetype":"locality",

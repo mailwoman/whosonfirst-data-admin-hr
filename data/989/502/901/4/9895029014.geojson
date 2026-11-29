@@ -9,6 +9,18 @@
     "geom:bbox":"16.7742,42.97248,16.7742,42.97248",
     "geom:latitude":42.97248,
     "geom:longitude":16.7742,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Crnja Luka",
+    "gn:country_code":"HR",
+    "gn:dem":14,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12047548,
+    "gn:latitude":42.97248,
+    "gn:longitude":16.7742,
+    "gn:modification_date":"2023-03-25",
+    "gn:name":"\u010crnja Luka",
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85684785 (Inland waters of Croatia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12047548: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12047548"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895029014,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"\u010crnja Luka",
     "wof:parent_id":85684785,
     "wof:placetype":"locality",

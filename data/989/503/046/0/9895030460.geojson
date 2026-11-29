@@ -9,7 +9,20 @@
     "geom:bbox":"14.88004,45.45512,14.88004,45.45512",
     "geom:latitude":45.45512,
     "geom:longitude":14.88004,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"11049452",
+    "gn:asciiname":"Zakrajc Brodski",
+    "gn:country_code":"HR",
+    "gn:dem":479,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510387,
+    "gn:latitude":45.45512,
+    "gn:longitude":14.88004,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Zakrajc Brodski",
     "gn:population":1,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684789 (Primorsko-goranska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510387: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510387"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030460,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Zakrajc Brodski",
     "wof:parent_id":85684789,
     "wof:placetype":"locality",

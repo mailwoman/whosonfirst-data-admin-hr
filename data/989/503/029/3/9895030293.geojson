@@ -9,7 +9,20 @@
     "geom:bbox":"15.11644,45.41723,15.11644,45.41723",
     "geom:latitude":45.41723,
     "geom:longitude":15.11644,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"3187256",
+    "gn:asciiname":"Nadvucnik",
+    "gn:country_code":"HR",
+    "gn:dem":401,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510201,
+    "gn:latitude":45.41723,
+    "gn:longitude":15.11644,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Nadvu\u010dnik",
     "gn:population":20,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684789 (Primorsko-goranska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510201: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510201"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030293,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Nadvu\u010dnik",
     "wof:parent_id":85684789,
     "wof:placetype":"locality",

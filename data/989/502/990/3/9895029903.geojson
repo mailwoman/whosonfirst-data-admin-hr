@@ -9,7 +9,20 @@
     "geom:bbox":"16.28704,45.82648,16.28704,45.82648",
     "geom:latitude":45.82648,
     "geom:longitude":16.28704,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"11048981",
+    "gn:asciiname":"Gornje Dvorisce",
+    "gn:country_code":"HR",
+    "gn:dem":127,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12509730,
+    "gn:latitude":45.82648,
+    "gn:longitude":16.28704,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Gornje Dvori\u0161\u0107e",
     "gn:population":61,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684765 (Zagrebacka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509730: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509730"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029903,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Gornje Dvori\u0161\u0107e",
     "wof:parent_id":85684765,
     "wof:placetype":"locality",

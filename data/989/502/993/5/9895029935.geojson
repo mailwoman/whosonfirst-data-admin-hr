@@ -9,7 +9,20 @@
     "geom:bbox":"16.09826,43.58421,16.09826,43.58421",
     "geom:latitude":43.58421,
     "geom:longitude":16.09826,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"11054612",
+    "gn:asciiname":"Blizna Donja",
+    "gn:country_code":"HR",
+    "gn:dem":406,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12509763,
+    "gn:latitude":43.58421,
+    "gn:longitude":16.09826,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Blizna Donja",
     "gn:population":217,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684781 (Splitsko-dalmatinska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509763: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509763"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029935,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Blizna Donja",
     "wof:parent_id":85684781,
     "wof:placetype":"locality",
