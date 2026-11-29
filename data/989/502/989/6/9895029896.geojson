@@ -9,7 +9,20 @@
     "geom:bbox":"15.47094,45.67182,15.47094,45.67182",
     "geom:latitude":45.67182,
     "geom:longitude":15.47094,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"11048992",
+    "gn:asciiname":"Radina Gorica",
+    "gn:country_code":"HR",
+    "gn:dem":226,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12509722,
+    "gn:latitude":45.67182,
+    "gn:longitude":15.47094,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Radina Gorica",
     "gn:population":11,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684765 (Zagrebacka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509722: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509722"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029896,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Radina Gorica",
     "wof:parent_id":85684765,
     "wof:placetype":"locality",

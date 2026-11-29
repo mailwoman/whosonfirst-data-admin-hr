@@ -9,7 +9,20 @@
     "geom:bbox":"15.71966,45.9574,15.71966,45.9574",
     "geom:latitude":45.9574,
     "geom:longitude":15.71966,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"11048984",
+    "gn:asciiname":"Vucilcevo",
+    "gn:country_code":"HR",
+    "gn:dem":157,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA2",
+    "gn:geonameid":12509391,
+    "gn:latitude":45.9574,
+    "gn:longitude":15.71966,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Vu\u010dil\u010devo",
     "gn:population":130,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684765 (Zagrebacka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509391: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509391"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029639,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Vu\u010dil\u010devo",
     "wof:parent_id":85684765,
     "wof:placetype":"locality",

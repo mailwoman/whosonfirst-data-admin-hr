@@ -9,7 +9,20 @@
     "geom:bbox":"15.60115,46.14255,15.60115,46.14255",
     "geom:latitude":46.14255,
     "geom:longitude":15.60115,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"11049220",
+    "gn:asciiname":"Bratkovec",
+    "gn:country_code":"HR",
+    "gn:dem":265,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510249,
+    "gn:latitude":46.14255,
+    "gn:longitude":15.60115,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Bratkovec",
     "gn:population":40,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684813 (Krapinsko-zagorska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510249: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510249"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030337,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Bratkovec",
     "wof:parent_id":85684813,
     "wof:placetype":"locality",

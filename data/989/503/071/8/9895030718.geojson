@@ -9,6 +9,19 @@
     "geom:bbox":"16.40039,46.26797,16.40039,46.26797",
     "geom:latitude":46.26797,
     "geom:longitude":16.40039,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"11049303",
+    "gn:asciiname":"Poduzetnicka Zona Jalzabet",
+    "gn:country_code":"HR",
+    "gn:dem":171,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12514160,
+    "gn:latitude":46.26797,
+    "gn:longitude":16.40039,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Poduzetni\u010dka Zona Jal\u017eabet",
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85684835 (Vara\u017edinska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12514160: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12514160"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895030718,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Poduzetni\u010dka Zona Jal\u017eabet",
     "wof:parent_id":85684835,
     "wof:placetype":"locality",

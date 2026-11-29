@@ -9,7 +9,20 @@
     "geom:bbox":"15.48473,45.43253,15.48473,45.43253",
     "geom:latitude":45.43253,
     "geom:longitude":15.48473,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"3201029",
+    "gn:asciiname":"Gorica",
+    "gn:country_code":"HR",
+    "gn:dem":122,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12500974,
+    "gn:latitude":45.43253,
+    "gn:longitude":15.48473,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Gorica",
     "gn:population":61,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684819 (Karlovacka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12500974: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12500974"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029146,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Gorica",
     "wof:parent_id":85684819,
     "wof:placetype":"locality",

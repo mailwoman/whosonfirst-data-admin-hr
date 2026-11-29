@@ -9,7 +9,20 @@
     "geom:bbox":"16.33713,45.32018,16.33713,45.32018",
     "geom:latitude":45.32018,
     "geom:longitude":16.33713,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"3193419",
+    "gn:asciiname":"Gornja Pastusa",
+    "gn:country_code":"HR",
+    "gn:dem":300,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12509110,
+    "gn:latitude":45.32018,
+    "gn:longitude":16.33713,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Gornja Pastu\u0161a",
     "gn:population":22,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684769 (Sisacko-moslavacka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509110: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509110"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029450,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Gornja Pastu\u0161a",
     "wof:parent_id":85684769,
     "wof:placetype":"locality",

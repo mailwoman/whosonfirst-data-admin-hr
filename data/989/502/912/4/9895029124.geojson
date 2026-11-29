@@ -9,7 +9,20 @@
     "geom:bbox":"14.37493,45.39537,14.37493,45.39537",
     "geom:latitude":45.39537,
     "geom:longitude":14.37493,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"11049453",
+    "gn:asciiname":"Kosi",
+    "gn:country_code":"HR",
+    "gn:dem":365,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12500946,
+    "gn:latitude":45.39537,
+    "gn:longitude":14.37493,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Kosi",
     "gn:population":994,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684789 (Primorsko-goranska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12500946: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12500946"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029124,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Kosi",
     "wof:parent_id":85684789,
     "wof:placetype":"locality",

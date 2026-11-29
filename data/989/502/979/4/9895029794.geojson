@@ -9,7 +9,20 @@
     "geom:bbox":"15.78936,46.02077,15.78936,46.02077",
     "geom:latitude":46.02077,
     "geom:longitude":15.78936,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"11049219",
+    "gn:asciiname":"Pozarkovec",
+    "gn:country_code":"HR",
+    "gn:dem":199,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12509567,
+    "gn:latitude":46.02077,
+    "gn:longitude":15.78936,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Po\u017earkovec",
     "gn:population":114,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684813 (Krapinsko-zagorska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509567: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509567"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029794,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Po\u017earkovec",
     "wof:parent_id":85684813,
     "wof:placetype":"locality",

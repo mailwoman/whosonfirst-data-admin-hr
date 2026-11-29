@@ -9,7 +9,20 @@
     "geom:bbox":"15.68051,45.69217,15.68051,45.69217",
     "geom:latitude":45.69217,
     "geom:longitude":15.68051,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"3198798",
+    "gn:asciiname":"Breznik Plesivicki",
+    "gn:country_code":"HR",
+    "gn:dem":147,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12509408,
+    "gn:latitude":45.69217,
+    "gn:longitude":15.68051,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Breznik Ple\u0161ivi\u010dki",
     "gn:population":124,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684765 (Zagrebacka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509408: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509408"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029656,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Breznik Ple\u0161ivi\u010dki",
     "wof:parent_id":85684765,
     "wof:placetype":"locality",

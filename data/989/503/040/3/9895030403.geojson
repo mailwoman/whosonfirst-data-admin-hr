@@ -9,7 +9,20 @@
     "geom:bbox":"18.03501,45.62694,18.03501,45.62694",
     "geom:latitude":45.62694,
     "geom:longitude":18.03501,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"11049471",
+    "gn:asciiname":"Grudnjak",
+    "gn:country_code":"HR",
+    "gn:dem":100,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510315,
+    "gn:latitude":45.62694,
+    "gn:longitude":18.03501,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Grudnjak",
     "gn:population":4,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684793 (Viroviticko-podravska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510315: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510315"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030403,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Grudnjak",
     "wof:parent_id":85684793,
     "wof:placetype":"locality",

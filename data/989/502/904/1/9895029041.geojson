@@ -9,6 +9,19 @@
     "geom:bbox":"16.42534,46.49334,16.42534,46.49334",
     "geom:latitude":46.49334,
     "geom:longitude":16.42534,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"11054846",
+    "gn:asciiname":"Sitnice",
+    "gn:country_code":"HR",
+    "gn:dem":180,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12204953,
+    "gn:latitude":46.49334,
+    "gn:longitude":16.42534,
+    "gn:modification_date":"2020-12-16",
+    "gn:name":"Sitnice",
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85684823 (Medimurska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12204953: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12204953"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895029041,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Sitnice",
     "wof:parent_id":85684823,
     "wof:placetype":"locality",

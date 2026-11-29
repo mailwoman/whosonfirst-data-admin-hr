@@ -9,7 +9,20 @@
     "geom:bbox":"15.4887,45.3323,15.4887,45.3323",
     "geom:latitude":45.3323,
     "geom:longitude":15.4887,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"11049266",
+    "gn:asciiname":"Kestenak",
+    "gn:country_code":"HR",
+    "gn:dem":234,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510004,
+    "gn:latitude":45.3323,
+    "gn:longitude":15.4887,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Kestenak",
     "gn:population":8,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684819 (Karlovacka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510004: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510004"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030169,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Kestenak",
     "wof:parent_id":85684819,
     "wof:placetype":"locality",

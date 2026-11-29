@@ -9,7 +9,20 @@
     "geom:bbox":"15.73057,46.02554,15.73057,46.02554",
     "geom:latitude":46.02554,
     "geom:longitude":15.73057,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"3198102",
+    "gn:asciiname":"Novi Dvori Klanjecki",
+    "gn:country_code":"HR",
+    "gn:dem":189,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12509453,
+    "gn:latitude":46.02554,
+    "gn:longitude":15.73057,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Novi Dvori Klanje\u010dki",
     "gn:population":207,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684813 (Krapinsko-zagorska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509453: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509453"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029700,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Novi Dvori Klanje\u010dki",
     "wof:parent_id":85684813,
     "wof:placetype":"locality",

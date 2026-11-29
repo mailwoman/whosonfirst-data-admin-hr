@@ -9,7 +9,20 @@
     "geom:bbox":"16.55775,46.09099,16.55775,46.09099",
     "geom:latitude":46.09099,
     "geom:longitude":16.55775,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"3197228",
+    "gn:asciiname":"Gornja Glogovnica",
+    "gn:country_code":"HR",
+    "gn:dem":178,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12509556,
+    "gn:latitude":46.09099,
+    "gn:longitude":16.55775,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Gornja Glogovnica",
     "gn:population":93,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684799 (Koprivnicko-kri\u017eevacka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509556: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509556"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029785,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Gornja Glogovnica",
     "wof:parent_id":85684799,
     "wof:placetype":"locality",

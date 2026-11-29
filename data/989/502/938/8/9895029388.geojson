@@ -9,7 +9,20 @@
     "geom:bbox":"14.15,45.14706,14.15,45.14706",
     "geom:latitude":45.14706,
     "geom:longitude":14.15,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"11054805",
+    "gn:asciiname":"Stepcici",
+    "gn:country_code":"HR",
+    "gn:dem":53,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12509011,
+    "gn:latitude":45.14706,
+    "gn:longitude":14.15,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Step\u010di\u0107i",
     "gn:population":36,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684829 (Istarska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509011: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509011"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029388,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Step\u010di\u0107i",
     "wof:parent_id":85684829,
     "wof:placetype":"locality",

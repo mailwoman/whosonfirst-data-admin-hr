@@ -9,7 +9,20 @@
     "geom:bbox":"14.08715,45.33689,14.08715,45.33689",
     "geom:latitude":45.33689,
     "geom:longitude":14.08715,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"11054807",
+    "gn:asciiname":"Lesiscina",
+    "gn:country_code":"HR",
+    "gn:dem":308,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12509042,
+    "gn:latitude":45.33689,
+    "gn:longitude":14.08715,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Lesi\u0161\u0107ina",
     "gn:population":75,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684829 (Istarska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509042: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509042"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029416,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Lesi\u0161\u0107ina",
     "wof:parent_id":85684829,
     "wof:placetype":"locality",

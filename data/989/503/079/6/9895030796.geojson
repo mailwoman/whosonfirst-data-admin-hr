@@ -9,7 +9,21 @@
     "geom:bbox":"14.36385,45.4608,14.36385,45.4608",
     "geom:latitude":45.4608,
     "geom:longitude":14.36385,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"11049437",
+    "gn:asciiname":"Laze pri Klani",
+    "gn:country_code":"HR",
+    "gn:dem":749,
+    "gn:elevation":650,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13353187,
+    "gn:latitude":45.4608,
+    "gn:longitude":14.36385,
+    "gn:modification_date":"2025-06-11",
+    "gn:name":"Laze pri Klani",
     "gn:population":15,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +44,11 @@
         {
             "citation":"The hierarchy of WOF region 85684789 (Primorsko-goranska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13353187: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13353187"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +73,7 @@
         }
     ],
     "wof:id":9895030796,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Laze pri Klani",
     "wof:parent_id":85684789,
     "wof:placetype":"locality",

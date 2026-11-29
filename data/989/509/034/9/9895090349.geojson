@@ -9,7 +9,20 @@
     "geom:bbox":"15.29744,45.68897,15.29744,45.68897",
     "geom:latitude":45.68897,
     "geom:longitude":15.29744,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"3193753",
+    "gn:asciiname":"Brezovica Zumberacka",
+    "gn:country_code":"HR",
+    "gn:dem":330,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510586,
+    "gn:latitude":45.68897,
+    "gn:longitude":15.29744,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Brezovica \u017dumbera\u010dka",
     "gn:population":17,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684819 (Karlovacka), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510586: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510586"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895090349,
-    "wof:lastmodified":1795746182,
+    "wof:lastmodified":1795932574,
     "wof:name":"Brezovica \u017dumbera\u010dka",
     "wof:parent_id":85684819,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"15.88497,45.73242,15.88497,45.73242",
     "geom:latitude":45.73242,
     "geom:longitude":15.88497,
+    "gn:admin1_code":"21",
+    "gn:admin2_code":"8531834",
+    "gn:asciiname":"Demerje",
+    "gn:country_code":"HR",
+    "gn:dem":123,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12212655,
+    "gn:latitude":45.73242,
+    "gn:longitude":15.88497,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Demerje",
     "gn:population":737,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684811 (Grad Zagreb), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12212655: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12212655"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029070,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Demerje",
     "wof:parent_id":85684811,
     "wof:placetype":"locality",

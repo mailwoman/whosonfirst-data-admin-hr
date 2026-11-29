@@ -9,7 +9,20 @@
     "geom:bbox":"17.20049,45.74949,17.20049,45.74949",
     "geom:latitude":45.74949,
     "geom:longitude":17.20049,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"3199514",
+    "gn:asciiname":"Mala Jasenovaca",
+    "gn:country_code":"HR",
+    "gn:dem":184,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12509655,
+    "gn:latitude":45.74949,
+    "gn:longitude":17.20049,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Mala Jasenova\u010da",
     "gn:population":2,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684753 (Bjelovarsko-bilogorska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509655: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509655"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029878,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Mala Jasenova\u010da",
     "wof:parent_id":85684753,
     "wof:placetype":"locality",

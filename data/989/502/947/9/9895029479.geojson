@@ -9,7 +9,20 @@
     "geom:bbox":"15.56474,45.56762,15.56474,45.56762",
     "geom:latitude":45.56762,
     "geom:longitude":15.56474,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"3198257",
+    "gn:asciiname":"Zagraj",
+    "gn:country_code":"HR",
+    "gn:dem":141,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12509155,
+    "gn:latitude":45.56762,
+    "gn:longitude":15.56474,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Zagraj",
     "gn:population":59,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684819 (Karlovacka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509155: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509155"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029479,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Zagraj",
     "wof:parent_id":85684819,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"15.92086,46.14161,15.92086,46.14161",
     "geom:latitude":46.14161,
     "geom:longitude":15.92086,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"11049212",
+    "gn:asciiname":"Kraljevec Radobojski",
+    "gn:country_code":"HR",
+    "gn:dem":206,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12509302,
+    "gn:latitude":46.14161,
+    "gn:longitude":15.92086,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Kraljevec Radobojski",
     "gn:population":44,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684813 (Krapinsko-zagorska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509302: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509302"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029581,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Kraljevec Radobojski",
     "wof:parent_id":85684813,
     "wof:placetype":"locality",

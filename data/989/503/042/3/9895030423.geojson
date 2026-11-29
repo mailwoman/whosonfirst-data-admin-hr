@@ -9,7 +9,20 @@
     "geom:bbox":"14.63757,45.54743,14.63757,45.54743",
     "geom:latitude":45.54743,
     "geom:longitude":14.63757,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"3202931",
+    "gn:asciiname":"Prhci",
+    "gn:country_code":"HR",
+    "gn:dem":623,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510336,
+    "gn:latitude":45.54743,
+    "gn:longitude":14.63757,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Prhci",
     "gn:population":8,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684789 (Primorsko-goranska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510336: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510336"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030423,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Prhci",
     "wof:parent_id":85684789,
     "wof:placetype":"locality",

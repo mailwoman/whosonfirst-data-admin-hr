@@ -9,7 +9,20 @@
     "geom:bbox":"15.34297,45.51349,15.34297,45.51349",
     "geom:latitude":45.51349,
     "geom:longitude":15.34297,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"11049276",
+    "gn:asciiname":"Kunici Ribnicki",
+    "gn:country_code":"HR",
+    "gn:dem":307,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12509225,
+    "gn:latitude":45.51349,
+    "gn:longitude":15.34297,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Kuni\u0107i Ribni\u010dki",
     "gn:population":18,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684819 (Karlovacka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509225: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509225"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029504,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Kuni\u0107i Ribni\u010dki",
     "wof:parent_id":85684819,
     "wof:placetype":"locality",

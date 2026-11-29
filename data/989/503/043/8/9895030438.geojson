@@ -9,7 +9,20 @@
     "geom:bbox":"13.69781,45.15512,13.69781,45.15512",
     "geom:latitude":45.15512,
     "geom:longitude":13.69781,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"11054828",
+    "gn:asciiname":"Kontesici",
+    "gn:country_code":"HR",
+    "gn:dem":110,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510361,
+    "gn:latitude":45.15512,
+    "gn:longitude":13.69781,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Konte\u0161i\u0107i",
     "gn:population":4,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684829 (Istarska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510361: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510361"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030438,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Konte\u0161i\u0107i",
     "wof:parent_id":85684829,
     "wof:placetype":"locality",

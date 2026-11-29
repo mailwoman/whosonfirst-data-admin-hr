@@ -9,6 +9,18 @@
     "geom:bbox":"14.39211,44.59798,14.39211,44.59798",
     "geom:latitude":44.59798,
     "geom:longitude":14.39211,
+    "gn:admin1_code":"12",
+    "gn:asciiname":"Studencic",
+    "gn:country_code":"HR",
+    "gn:dem":-1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12047435,
+    "gn:latitude":44.59798,
+    "gn:longitude":14.39211,
+    "gn:modification_date":"2019-05-29",
+    "gn:name":"Studen\u010di\u0107",
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85684789 (Primorsko-goranska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12047435: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12047435"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895028926,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Studen\u010di\u0107",
     "wof:parent_id":85684789,
     "wof:placetype":"locality",

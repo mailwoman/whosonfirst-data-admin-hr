@@ -9,7 +9,20 @@
     "geom:bbox":"16.37381,45.91793,16.37381,45.91793",
     "geom:latitude":45.91793,
     "geom:longitude":16.37381,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"3187264",
+    "gn:asciiname":"Graberanec",
+    "gn:country_code":"HR",
+    "gn:dem":147,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12509744,
+    "gn:latitude":45.91793,
+    "gn:longitude":16.37381,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Graberanec",
     "gn:population":1,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684765 (Zagrebacka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509744: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509744"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029916,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Graberanec",
     "wof:parent_id":85684765,
     "wof:placetype":"locality",

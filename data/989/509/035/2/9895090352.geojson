@@ -9,7 +9,19 @@
     "geom:bbox":"18.88007,45.77468,18.88007,45.77468",
     "geom:latitude":45.77468,
     "geom:longitude":18.88007,
+    "gn:admin1_code":"10",
+    "gn:asciiname":"Liberpolis",
+    "gn:country_code":"HR",
+    "gn:dem":77,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLG",
+    "gn:geonameid":13405691,
+    "gn:latitude":45.77468,
+    "gn:longitude":18.88007,
+    "gn:modification_date":"2025-07-02",
+    "gn:name":"Liberpolis",
     "gn:population":63,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85684805 (Osjecko-baranjska), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13405691: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13405691"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895090352,
-    "wof:lastmodified":1795746182,
+    "wof:lastmodified":1795932574,
     "wof:name":"Liberpolis",
     "wof:parent_id":85684805,
     "wof:placetype":"locality",

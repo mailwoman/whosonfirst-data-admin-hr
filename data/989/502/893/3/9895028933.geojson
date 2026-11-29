@@ -9,7 +9,20 @@
     "geom:bbox":"14.11873,45.08039,14.11873,45.08039",
     "geom:latitude":45.08039,
     "geom:longitude":14.11873,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"3196833",
+    "gn:asciiname":"Presika",
+    "gn:country_code":"HR",
+    "gn:dem":297,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12047450,
+    "gn:latitude":45.08039,
+    "gn:longitude":14.11873,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Presika",
     "gn:population":561,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684829 (Istarska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12047450: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12047450"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895028933,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Presika",
     "wof:parent_id":85684829,
     "wof:placetype":"locality",

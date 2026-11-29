@@ -9,6 +9,18 @@
     "geom:bbox":"17.02992,43.03103,17.02992,43.03103",
     "geom:latitude":43.03103,
     "geom:longitude":17.02992,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Mirca",
+    "gn:country_code":"HR",
+    "gn:dem":2,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12047430,
+    "gn:latitude":43.03103,
+    "gn:longitude":17.02992,
+    "gn:modification_date":"2019-05-29",
+    "gn:name":"Mirca",
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85684775 (Dubrovacko-neretvanska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12047430: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12047430"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895028922,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Mirca",
     "wof:parent_id":85684775,
     "wof:placetype":"locality",

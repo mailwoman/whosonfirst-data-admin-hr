@@ -9,7 +9,20 @@
     "geom:bbox":"14.53354,45.12432,14.53354,45.12432",
     "geom:latitude":45.12432,
     "geom:longitude":14.53354,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"11072236",
+    "gn:asciiname":"Radici",
+    "gn:country_code":"HR",
+    "gn:dem":98,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12509327,
+    "gn:latitude":45.12432,
+    "gn:longitude":14.53354,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Radi\u0107i",
     "gn:population":207,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684789 (Primorsko-goranska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509327: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509327"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029605,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Radi\u0107i",
     "wof:parent_id":85684789,
     "wof:placetype":"locality",

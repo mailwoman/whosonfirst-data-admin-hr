@@ -9,7 +9,20 @@
     "geom:bbox":"16.61738,45.69689,16.61738,45.69689",
     "geom:latitude":45.69689,
     "geom:longitude":16.61738,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"3202819",
+    "gn:asciiname":"Pobrgani",
+    "gn:country_code":"HR",
+    "gn:dem":143,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510267,
+    "gn:latitude":45.69689,
+    "gn:longitude":16.61738,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Pobr\u0111ani",
     "gn:population":33,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684753 (Bjelovarsko-bilogorska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510267: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510267"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030355,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Pobr\u0111ani",
     "wof:parent_id":85684753,
     "wof:placetype":"locality",

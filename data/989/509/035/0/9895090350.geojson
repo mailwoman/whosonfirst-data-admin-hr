@@ -9,6 +9,19 @@
     "geom:bbox":"15.13893,45.44289,15.13893,45.44289",
     "geom:latitude":45.44289,
     "geom:longitude":15.13893,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"3187256",
+    "gn:asciiname":"Lesci",
+    "gn:country_code":"HR",
+    "gn:dem":299,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12514240,
+    "gn:latitude":45.44289,
+    "gn:longitude":15.13893,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Lesci",
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85684789 (Primorsko-goranska), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12514240: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12514240"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895090350,
-    "wof:lastmodified":1795746182,
+    "wof:lastmodified":1795932574,
     "wof:name":"Lesci",
     "wof:parent_id":85684789,
     "wof:placetype":"locality",

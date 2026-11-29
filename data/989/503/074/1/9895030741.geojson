@@ -9,6 +9,19 @@
     "geom:bbox":"15.40154,45.72584,15.40154,45.72584",
     "geom:latitude":45.72584,
     "geom:longitude":15.40154,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"11049006",
+    "gn:asciiname":"Plavci",
+    "gn:country_code":"HR",
+    "gn:dem":494,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12514208,
+    "gn:latitude":45.72584,
+    "gn:longitude":15.40154,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Plavci",
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85684765 (Zagrebacka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12514208: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12514208"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895030741,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Plavci",
     "wof:parent_id":85684765,
     "wof:placetype":"locality",

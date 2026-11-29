@@ -9,7 +9,20 @@
     "geom:bbox":"15.18436,45.42167,15.18436,45.42167",
     "geom:latitude":45.42167,
     "geom:longitude":15.18436,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"3187256",
+    "gn:asciiname":"Damalj",
+    "gn:country_code":"HR",
+    "gn:dem":219,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510215,
+    "gn:latitude":45.42167,
+    "gn:longitude":15.18436,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Damalj",
     "gn:population":19,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684789 (Primorsko-goranska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510215: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510215"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030307,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Damalj",
     "wof:parent_id":85684789,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"14.8309,45.41932,14.8309,45.41932",
     "geom:latitude":45.41932,
     "geom:longitude":14.8309,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"3202102",
+    "gn:asciiname":"Gornji Turni",
+    "gn:country_code":"HR",
+    "gn:dem":400,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12509929,
+    "gn:latitude":45.41932,
+    "gn:longitude":14.8309,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Gornji Turni",
     "gn:population":9,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684789 (Primorsko-goranska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509929: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509929"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030094,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Gornji Turni",
     "wof:parent_id":85684789,
     "wof:placetype":"locality",

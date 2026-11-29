@@ -9,7 +9,20 @@
     "geom:bbox":"15.73322,46.19565,15.73322,46.19565",
     "geom:latitude":46.19565,
     "geom:longitude":15.73322,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"11054900",
+    "gn:asciiname":"Kostelsko",
+    "gn:country_code":"HR",
+    "gn:dem":348,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12509283,
+    "gn:latitude":46.19565,
+    "gn:longitude":15.73322,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Kostelsko",
     "gn:population":211,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684813 (Krapinsko-zagorska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509283: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509283"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029562,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Kostelsko",
     "wof:parent_id":85684813,
     "wof:placetype":"locality",

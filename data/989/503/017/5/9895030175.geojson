@@ -9,7 +9,20 @@
     "geom:bbox":"15.41691,45.29541,15.41691,45.29541",
     "geom:latitude":45.29541,
     "geom:longitude":15.41691,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"11049266",
+    "gn:asciiname":"Svojic",
+    "gn:country_code":"HR",
+    "gn:dem":207,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510010,
+    "gn:latitude":45.29541,
+    "gn:longitude":15.41691,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Svoji\u0107",
     "gn:population":15,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684819 (Karlovacka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510010: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510010"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030175,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Svoji\u0107",
     "wof:parent_id":85684819,
     "wof:placetype":"locality",

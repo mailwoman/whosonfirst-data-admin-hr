@@ -9,6 +9,19 @@
     "geom:bbox":"14.29,45.36583,14.29,45.36583",
     "geom:latitude":45.36583,
     "geom:longitude":14.29,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"11049443",
+    "gn:asciiname":"Gornji Rukavac",
+    "gn:country_code":"HR",
+    "gn:dem":414,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3199931,
+    "gn:latitude":45.36583,
+    "gn:longitude":14.29,
+    "gn:modification_date":"2016-12-26",
+    "gn:name":"Gornji Rukavac",
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85684789 (Primorsko-goranska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3199931: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3199931"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895028897,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Gornji Rukavac",
     "wof:parent_id":85684789,
     "wof:placetype":"locality",

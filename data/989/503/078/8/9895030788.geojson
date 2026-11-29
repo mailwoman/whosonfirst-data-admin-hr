@@ -9,7 +9,20 @@
     "geom:bbox":"16.53729,43.50365,16.53729,43.50365",
     "geom:latitude":43.50365,
     "geom:longitude":16.53729,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"11054619",
+    "gn:asciiname":"Podstrana - Sita",
+    "gn:country_code":"HR",
+    "gn:dem":63,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12514312,
+    "gn:latitude":43.50365,
+    "gn:longitude":16.53729,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Podstrana - Sita",
     "gn:population":2130,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684781 (Splitsko-dalmatinska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12514312: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12514312"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030788,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Podstrana - Sita",
     "wof:parent_id":85684781,
     "wof:placetype":"locality",

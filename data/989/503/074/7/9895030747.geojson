@@ -9,6 +9,19 @@
     "geom:bbox":"17.41834,45.44666,17.41834,45.44666",
     "geom:latitude":45.44666,
     "geom:longitude":17.41834,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"3193705",
+    "gn:asciiname":"Prgomelje",
+    "gn:country_code":"HR",
+    "gn:dem":372,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12514218,
+    "gn:latitude":45.44666,
+    "gn:longitude":17.41834,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Prgomelje",
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85684763 (Po\u017ee\u0161ko-slavonska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12514218: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12514218"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895030747,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Prgomelje",
     "wof:parent_id":85684763,
     "wof:placetype":"locality",

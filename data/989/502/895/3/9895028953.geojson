@@ -9,6 +9,18 @@
     "geom:bbox":"16.26696,43.40932,16.26696,43.40932",
     "geom:latitude":43.40932,
     "geom:longitude":16.26696,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Donja Kruscica",
+    "gn:country_code":"HR",
+    "gn:dem":14,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12047477,
+    "gn:latitude":43.40932,
+    "gn:longitude":16.26696,
+    "gn:modification_date":"2019-05-30",
+    "gn:name":"Donja Kru\u0161\u010dica",
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85684785 (Inland waters of Croatia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12047477: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12047477"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895028953,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Donja Kru\u0161\u010dica",
     "wof:parent_id":85684785,
     "wof:placetype":"locality",

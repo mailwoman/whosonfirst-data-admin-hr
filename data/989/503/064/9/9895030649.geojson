@@ -9,7 +9,20 @@
     "geom:bbox":"17.47218,45.36808,17.47218,45.36808",
     "geom:latitude":45.36808,
     "geom:longitude":17.47218,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"11049472",
+    "gn:asciiname":"Jeminovac",
+    "gn:country_code":"HR",
+    "gn:dem":324,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510599,
+    "gn:latitude":45.36808,
+    "gn:longitude":17.47218,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Jeminovac",
     "gn:population":5,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684763 (Po\u017ee\u0161ko-slavonska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510599: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510599"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030649,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Jeminovac",
     "wof:parent_id":85684763,
     "wof:placetype":"locality",

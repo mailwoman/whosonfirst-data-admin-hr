@@ -9,7 +9,20 @@
     "geom:bbox":"15.86408,46.06043,15.86408,46.06043",
     "geom:latitude":46.06043,
     "geom:longitude":15.86408,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"11049189",
+    "gn:asciiname":"Jurjevec",
+    "gn:country_code":"HR",
+    "gn:dem":224,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12509803,
+    "gn:latitude":46.06043,
+    "gn:longitude":15.86408,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Jurjevec",
     "gn:population":140,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684813 (Krapinsko-zagorska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509803: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509803"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029972,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Jurjevec",
     "wof:parent_id":85684813,
     "wof:placetype":"locality",

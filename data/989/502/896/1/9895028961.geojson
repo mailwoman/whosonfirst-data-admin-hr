@@ -9,6 +9,18 @@
     "geom:bbox":"13.53178,45.41342,13.53178,45.41342",
     "geom:latitude":45.41342,
     "geom:longitude":13.53178,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Rozac",
+    "gn:country_code":"HR",
+    "gn:dem":12,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12047487,
+    "gn:latitude":45.41342,
+    "gn:longitude":13.53178,
+    "gn:modification_date":"2019-05-31",
+    "gn:name":"Ro\u017eac",
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85684829 (Istarska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12047487: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12047487"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895028961,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Ro\u017eac",
     "wof:parent_id":85684829,
     "wof:placetype":"locality",

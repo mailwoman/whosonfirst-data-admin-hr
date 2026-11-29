@@ -9,7 +9,20 @@
     "geom:bbox":"16.28961,46.44968,16.28961,46.44968",
     "geom:latitude":46.44968,
     "geom:longitude":16.28961,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"11054839",
+    "gn:asciiname":"Martinusevec",
+    "gn:country_code":"HR",
+    "gn:dem":244,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12205086,
+    "gn:latitude":46.44968,
+    "gn:longitude":16.28961,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Martinu\u0161evec",
     "gn:population":110,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684823 (Medimurska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12205086: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12205086"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029048,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Martinu\u0161evec",
     "wof:parent_id":85684823,
     "wof:placetype":"locality",

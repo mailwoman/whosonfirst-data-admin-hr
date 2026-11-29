@@ -9,7 +9,20 @@
     "geom:bbox":"16.4196,45.44117,16.4196,45.44117",
     "geom:latitude":45.44117,
     "geom:longitude":16.4196,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"3190812",
+    "gn:asciiname":"Crnac",
+    "gn:country_code":"HR",
+    "gn:dem":98,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12500966,
+    "gn:latitude":45.44117,
+    "gn:longitude":16.4196,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Crnac",
     "gn:population":656,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684769 (Sisacko-moslavacka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12500966: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12500966"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029138,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Crnac",
     "wof:parent_id":85684769,
     "wof:placetype":"locality",

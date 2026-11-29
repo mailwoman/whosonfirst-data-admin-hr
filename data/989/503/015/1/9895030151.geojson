@@ -9,7 +9,20 @@
     "geom:bbox":"15.93541,46.21074,15.93541,46.21074",
     "geom:latitude":46.21074,
     "geom:longitude":15.93541,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"11049013",
+    "gn:asciiname":"Cerje Jesenjsko",
+    "gn:country_code":"HR",
+    "gn:dem":280,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12509986,
+    "gn:latitude":46.21074,
+    "gn:longitude":15.93541,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Cerje Jesenjsko",
     "gn:population":148,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684813 (Krapinsko-zagorska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509986: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509986"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030151,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Cerje Jesenjsko",
     "wof:parent_id":85684813,
     "wof:placetype":"locality",

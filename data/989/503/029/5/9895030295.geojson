@@ -9,7 +9,20 @@
     "geom:bbox":"15.13541,45.41092,15.13541,45.41092",
     "geom:latitude":45.41092,
     "geom:longitude":15.13541,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"3187256",
+    "gn:asciiname":"Vucnik",
+    "gn:country_code":"HR",
+    "gn:dem":350,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510203,
+    "gn:latitude":45.41092,
+    "gn:longitude":15.13541,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Vu\u010dnik",
     "gn:population":12,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684789 (Primorsko-goranska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510203: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510203"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030295,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Vu\u010dnik",
     "wof:parent_id":85684789,
     "wof:placetype":"locality",

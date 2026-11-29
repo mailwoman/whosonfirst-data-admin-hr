@@ -9,7 +9,20 @@
     "geom:bbox":"15.5469,45.57379,15.5469,45.57379",
     "geom:latitude":45.57379,
     "geom:longitude":15.5469,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"3198257",
+    "gn:asciiname":"Gorscaki",
+    "gn:country_code":"HR",
+    "gn:dem":116,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12509154,
+    "gn:latitude":45.57379,
+    "gn:longitude":15.5469,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Gor\u0161\u0107aki",
     "gn:population":121,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684819 (Karlovacka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509154: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509154"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029478,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Gor\u0161\u0107aki",
     "wof:parent_id":85684819,
     "wof:placetype":"locality",

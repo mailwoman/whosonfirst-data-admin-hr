@@ -9,7 +9,20 @@
     "geom:bbox":"17.57058,45.70418,17.57058,45.70418",
     "geom:latitude":45.70418,
     "geom:longitude":17.57058,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"11049470",
+    "gn:asciiname":"Novo Kusonje",
+    "gn:country_code":"HR",
+    "gn:dem":136,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510609,
+    "gn:latitude":45.70418,
+    "gn:longitude":17.57058,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Novo Kusonje",
     "gn:population":15,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684793 (Viroviticko-podravska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510609: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510609"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030658,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Novo Kusonje",
     "wof:parent_id":85684793,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"14.62289,45.56253,14.62289,45.56253",
     "geom:latitude":45.56253,
     "geom:longitude":14.62289,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"3202931",
+    "gn:asciiname":"Selo",
+    "gn:country_code":"HR",
+    "gn:dem":844,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510326,
+    "gn:latitude":45.56253,
+    "gn:longitude":14.62289,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Selo",
     "gn:population":37,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684789 (Primorsko-goranska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510326: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510326"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030413,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Selo",
     "wof:parent_id":85684789,
     "wof:placetype":"locality",

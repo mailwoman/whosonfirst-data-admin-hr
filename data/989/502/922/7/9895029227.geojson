@@ -9,7 +9,20 @@
     "geom:bbox":"16.00251,46.22713,16.00251,46.22713",
     "geom:latitude":46.22713,
     "geom:longitude":16.00251,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"11049296",
+    "gn:asciiname":"Vrhovec Bednjanski",
+    "gn:country_code":"HR",
+    "gn:dem":246,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12508789,
+    "gn:latitude":46.22713,
+    "gn:longitude":16.00251,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Vrhovec Bednjanski",
     "gn:population":33,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684835 (Vara\u017edinska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12508789: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12508789"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029227,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Vrhovec Bednjanski",
     "wof:parent_id":85684835,
     "wof:placetype":"locality",

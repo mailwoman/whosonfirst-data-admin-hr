@@ -9,7 +9,20 @@
     "geom:bbox":"14.44778,45.37862,14.44778,45.37862",
     "geom:latitude":45.37862,
     "geom:longitude":14.44778,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"11049435",
+    "gn:asciiname":"Drastin",
+    "gn:country_code":"HR",
+    "gn:dem":264,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510170,
+    "gn:latitude":45.37862,
+    "gn:longitude":14.44778,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Drastin",
     "gn:population":38,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684789 (Primorsko-goranska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510170: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510170"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030264,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Drastin",
     "wof:parent_id":85684789,
     "wof:placetype":"locality",

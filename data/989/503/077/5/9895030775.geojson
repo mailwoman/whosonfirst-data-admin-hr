@@ -9,6 +9,19 @@
     "geom:bbox":"15.5231,45.79588,15.5231,45.79588",
     "geom:latitude":45.79588,
     "geom:longitude":15.5231,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"3191315",
+    "gn:asciiname":"Tisovac Zumberacki",
+    "gn:country_code":"HR",
+    "gn:dem":562,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12514248,
+    "gn:latitude":45.79588,
+    "gn:longitude":15.5231,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Tisovac \u017dumbera\u010dki",
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85684765 (Zagrebacka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12514248: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12514248"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895030775,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Tisovac \u017dumbera\u010dki",
     "wof:parent_id":85684765,
     "wof:placetype":"locality",

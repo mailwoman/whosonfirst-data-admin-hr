@@ -9,7 +9,20 @@
     "geom:bbox":"16.1583,46.01516,16.1583,46.01516",
     "geom:latitude":46.01516,
     "geom:longitude":16.1583,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"11054890",
+    "gn:asciiname":"Globocec",
+    "gn:country_code":"HR",
+    "gn:dem":254,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12503557,
+    "gn:latitude":46.01516,
+    "gn:longitude":16.1583,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Globo\u010dec",
     "gn:population":490,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684813 (Krapinsko-zagorska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12503557: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12503557"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029165,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Globo\u010dec",
     "wof:parent_id":85684813,
     "wof:placetype":"locality",

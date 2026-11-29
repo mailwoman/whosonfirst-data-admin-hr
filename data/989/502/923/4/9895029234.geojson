@@ -9,7 +9,20 @@
     "geom:bbox":"16.17465,46.29638,16.17465,46.29638",
     "geom:latitude":46.29638,
     "geom:longitude":16.17465,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"11049311",
+    "gn:asciiname":"Koretinec",
+    "gn:country_code":"HR",
+    "gn:dem":195,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12508796,
+    "gn:latitude":46.29638,
+    "gn:longitude":16.17465,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Koretinec",
     "gn:population":351,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684835 (Vara\u017edinska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12508796: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12508796"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029234,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Koretinec",
     "wof:parent_id":85684835,
     "wof:placetype":"locality",

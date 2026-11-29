@@ -9,7 +9,20 @@
     "geom:bbox":"15.73877,45.91672,15.73877,45.91672",
     "geom:latitude":45.91672,
     "geom:longitude":15.73877,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"11048997",
+    "gn:asciiname":"Celine Goricke",
+    "gn:country_code":"HR",
+    "gn:dem":223,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12509263,
+    "gn:latitude":45.91672,
+    "gn:longitude":15.73877,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Celine Gori\u010dke",
     "gn:population":119,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684765 (Zagrebacka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509263: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509263"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029542,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Celine Gori\u010dke",
     "wof:parent_id":85684765,
     "wof:placetype":"locality",

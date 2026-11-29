@@ -9,7 +9,20 @@
     "geom:bbox":"17.92211,45.75911,17.92211,45.75911",
     "geom:latitude":45.75911,
     "geom:longitude":17.92211,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"11054477",
+    "gn:asciiname":"Gezinci",
+    "gn:country_code":"HR",
+    "gn:dem":93,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510616,
+    "gn:latitude":45.75911,
+    "gn:longitude":17.92211,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Gezinci",
     "gn:population":24,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684805 (Osjecko-baranjska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510616: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510616"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030663,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Gezinci",
     "wof:parent_id":85684805,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"17.32981,45.85347,17.32981,45.85347",
     "geom:latitude":45.85347,
     "geom:longitude":17.32981,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"3187693",
+    "gn:asciiname":"Korija",
+    "gn:country_code":"HR",
+    "gn:dem":119,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12500968,
+    "gn:latitude":45.85347,
+    "gn:longitude":17.32981,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Korija",
     "gn:population":648,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684793 (Viroviticko-podravska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12500968: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12500968"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029140,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Korija",
     "wof:parent_id":85684793,
     "wof:placetype":"locality",

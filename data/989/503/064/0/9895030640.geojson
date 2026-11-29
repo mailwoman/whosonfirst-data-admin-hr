@@ -9,7 +9,20 @@
     "geom:bbox":"18.14087,45.55265,18.14087,45.55265",
     "geom:latitude":45.55265,
     "geom:longitude":18.14087,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"3194580",
+    "gn:asciiname":"Ribnjak",
+    "gn:country_code":"HR",
+    "gn:dem":95,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510590,
+    "gn:latitude":45.55265,
+    "gn:longitude":18.14087,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Ribnjak",
     "gn:population":45,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684805 (Osjecko-baranjska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510590: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510590"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030640,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Ribnjak",
     "wof:parent_id":85684805,
     "wof:placetype":"locality",

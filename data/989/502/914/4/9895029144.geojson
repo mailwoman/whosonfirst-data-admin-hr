@@ -9,7 +9,20 @@
     "geom:bbox":"16.54213,43.50467,16.54213,43.50467",
     "geom:latitude":43.50467,
     "geom:longitude":16.54213,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"11054619",
+    "gn:asciiname":"Podstrana - Strozanac Gornji",
+    "gn:country_code":"HR",
+    "gn:dem":240,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12500972,
+    "gn:latitude":43.50467,
+    "gn:longitude":16.54213,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Podstrana - Stro\u017eanac Gornji",
     "gn:population":629,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684781 (Splitsko-dalmatinska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12500972: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12500972"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029144,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Podstrana - Stro\u017eanac Gornji",
     "wof:parent_id":85684781,
     "wof:placetype":"locality",

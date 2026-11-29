@@ -9,7 +9,20 @@
     "geom:bbox":"16.33655,46.47194,16.33655,46.47194",
     "geom:latitude":46.47194,
     "geom:longitude":16.33655,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"11054886",
+    "gn:asciiname":"Prekopa",
+    "gn:country_code":"HR",
+    "gn:dem":300,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12200412,
+    "gn:latitude":46.47194,
+    "gn:longitude":16.33655,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Prekopa",
     "gn:population":224,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684823 (Medimurska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12200412: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12200412"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029032,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Prekopa",
     "wof:parent_id":85684823,
     "wof:placetype":"locality",

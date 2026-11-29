@@ -9,6 +9,19 @@
     "geom:bbox":"15.50536,45.74011,15.50536,45.74011",
     "geom:latitude":45.74011,
     "geom:longitude":15.50536,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"11048992",
+    "gn:asciiname":"Stanicici Zumberacki",
+    "gn:country_code":"HR",
+    "gn:dem":474,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12514247,
+    "gn:latitude":45.74011,
+    "gn:longitude":15.50536,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Stani\u010di\u0107i \u017dumbera\u010dki",
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85684765 (Zagrebacka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12514247: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12514247"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895030774,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Stani\u010di\u0107i \u017dumbera\u010dki",
     "wof:parent_id":85684765,
     "wof:placetype":"locality",

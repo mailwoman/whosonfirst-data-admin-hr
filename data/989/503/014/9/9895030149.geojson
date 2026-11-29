@@ -9,7 +9,20 @@
     "geom:bbox":"16.24539,45.67976,16.24539,45.67976",
     "geom:latitude":45.67976,
     "geom:longitude":16.24539,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"11048998",
+    "gn:asciiname":"Vrbovo Posavsko",
+    "gn:country_code":"HR",
+    "gn:dem":92,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12509984,
+    "gn:latitude":45.67976,
+    "gn:longitude":16.24539,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Vrbovo Posavsko",
     "gn:population":150,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684765 (Zagrebacka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509984: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509984"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030149,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Vrbovo Posavsko",
     "wof:parent_id":85684765,
     "wof:placetype":"locality",

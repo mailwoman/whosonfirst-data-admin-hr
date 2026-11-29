@@ -9,7 +9,20 @@
     "geom:bbox":"13.90447,45.17927,13.90447,45.17927",
     "geom:latitude":45.17927,
     "geom:longitude":13.90447,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"3193560",
+    "gn:asciiname":"Zabrezani",
+    "gn:country_code":"HR",
+    "gn:dem":386,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12508751,
+    "gn:latitude":45.17927,
+    "gn:longitude":13.90447,
+    "gn:modification_date":"2024-09-29",
+    "gn:name":"Zabre\u017eani",
     "gn:population":454,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684829 (Istarska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12508751: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12508751"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029190,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Zabre\u017eani",
     "wof:parent_id":85684829,
     "wof:placetype":"locality",

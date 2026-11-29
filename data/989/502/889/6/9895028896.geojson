@@ -9,7 +9,20 @@
     "geom:bbox":"15.62028,45.64556,15.62028,45.64556",
     "geom:latitude":45.64556,
     "geom:longitude":15.62028,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"3198798",
+    "gn:asciiname":"Novaki",
+    "gn:country_code":"HR",
+    "gn:dem":124,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3194442,
+    "gn:latitude":45.64556,
+    "gn:longitude":15.62028,
+    "gn:modification_date":"2023-04-05",
+    "gn:name":"Novaki",
     "gn:population":272,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684765 (Zagrebacka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3194442: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3194442"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895028896,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Novaki",
     "wof:parent_id":85684765,
     "wof:placetype":"locality",

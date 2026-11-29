@@ -9,6 +9,19 @@
     "geom:bbox":"15.00439,45.41432,15.00439,45.41432",
     "geom:latitude":45.41432,
     "geom:longitude":15.00439,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"3187256",
+    "gn:asciiname":"Gornji Vuksici",
+    "gn:country_code":"HR",
+    "gn:dem":477,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12514242,
+    "gn:latitude":45.41432,
+    "gn:longitude":15.00439,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Gornji Vuk\u0161i\u0107i",
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85684789 (Primorsko-goranska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12514242: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12514242"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895030769,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Gornji Vuk\u0161i\u0107i",
     "wof:parent_id":85684789,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"15.42423,45.64864,15.42423,45.64864",
     "geom:latitude":45.64864,
     "geom:longitude":15.42423,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"3193753",
+    "gn:asciiname":"Obrez Vivodinski",
+    "gn:country_code":"HR",
+    "gn:dem":156,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12509240,
+    "gn:latitude":45.64864,
+    "gn:longitude":15.42423,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Obre\u017e Vivodinski",
     "gn:population":75,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684819 (Karlovacka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12509240: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12509240"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895029519,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Obre\u017e Vivodinski",
     "wof:parent_id":85684819,
     "wof:placetype":"locality",

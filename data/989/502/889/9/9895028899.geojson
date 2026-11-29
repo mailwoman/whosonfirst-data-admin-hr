@@ -9,6 +9,20 @@
     "geom:bbox":"13.57177,45.467,13.57177,45.467",
     "geom:latitude":45.467,
     "geom:longitude":13.57177,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"11129767",
+    "gn:asciiname":"Valica",
+    "gn:country_code":"HR",
+    "gn:dem":71,
+    "gn:elevation":0,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11071350,
+    "gn:latitude":45.467,
+    "gn:longitude":13.57177,
+    "gn:modification_date":"2016-12-22",
+    "gn:name":"Valica",
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -29,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684829 (Istarska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11071350: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11071350"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +72,7 @@
         }
     ],
     "wof:id":9895028899,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Valica",
     "wof:parent_id":85684829,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"15.29114,45.40485,15.29114,45.40485",
     "geom:latitude":45.40485,
     "geom:longitude":15.29114,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"11049267",
+    "gn:asciiname":"Orisje",
+    "gn:country_code":"HR",
+    "gn:dem":203,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA2",
+    "gn:geonameid":12510425,
+    "gn:latitude":45.40485,
+    "gn:longitude":15.29114,
+    "gn:modification_date":"2023-03-11",
+    "gn:name":"Ori\u0161je",
     "gn:population":39,
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85684819 (Karlovacka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510425: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510425"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895030492,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Ori\u0161je",
     "wof:parent_id":85684819,
     "wof:placetype":"locality",

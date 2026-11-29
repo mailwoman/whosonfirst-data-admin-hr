@@ -9,6 +9,18 @@
     "geom:bbox":"16.94795,43.11403,16.94795,43.11403",
     "geom:latitude":43.11403,
     "geom:longitude":16.94795,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Torac",
+    "gn:country_code":"HR",
+    "gn:dem":7,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12047547,
+    "gn:latitude":43.11403,
+    "gn:longitude":16.94795,
+    "gn:modification_date":"2023-03-25",
+    "gn:name":"Torac",
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85684781 (Splitsko-dalmatinska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12047547: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12047547"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895029013,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Torac",
     "wof:parent_id":85684781,
     "wof:placetype":"locality",

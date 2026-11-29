@@ -9,6 +9,18 @@
     "geom:bbox":"14.02423,44.92762,14.02423,44.92762",
     "geom:latitude":44.92762,
     "geom:longitude":14.02423,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Duga Uvala",
+    "gn:country_code":"HR",
+    "gn:dem":40,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12047492,
+    "gn:latitude":44.92762,
+    "gn:longitude":14.02423,
+    "gn:modification_date":"2019-05-31",
+    "gn:name":"Duga Uvala",
+    "gn:timezone":"Europe/Zagreb",
     "iso:country":"HR",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85684829 (Istarska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12047492: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12047492"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895028965,
-    "wof:lastmodified":1795734984,
+    "wof:lastmodified":1795932574,
     "wof:name":"Duga Uvala",
     "wof:parent_id":85684829,
     "wof:placetype":"locality",
