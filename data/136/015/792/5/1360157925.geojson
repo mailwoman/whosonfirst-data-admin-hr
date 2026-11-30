@@ -26,6 +26,12 @@
     "lbl:bbox":"17.06806,43.51083,17.10806,43.55083",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8983555152316: \"1b1a0225-ce65-4d81-9c46-6c38fa5b87f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -88,7 +94,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3284854
+        "gn:id":3284854,
+        "ovtr:id":"1b1a0225-ce65-4d81-9c46-6c38fa5b87f9"
     },
     "wof:country":"HR",
     "wof:geomhash":"f91bb9e03f73e2340aea6263477eb650",
@@ -101,7 +108,7 @@
         }
     ],
     "wof:id":1360157925,
-    "wof:lastmodified":1566647296,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malenice",
     "wof:parent_id":85684781,
     "wof:placetype":"locality",

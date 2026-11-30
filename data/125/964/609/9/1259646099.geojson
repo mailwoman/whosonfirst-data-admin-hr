@@ -26,6 +26,12 @@
     "lbl:bbox":"15.42528,44.01917,15.46528,44.05917",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8869472290651: \"1503f288-361f-4a19-873c-ec2fe1933865\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3215486
+        "gn:id":3215486,
+        "ovtr:id":"1503f288-361f-4a19-873c-ec2fe1933865"
     },
     "wof:country":"HR",
     "wof:geomhash":"ba349636e10d13c8c7e5d1f79e0f9e85",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1259646099,
-    "wof:lastmodified":1566647670,
+    "wof:lastmodified":1796066469,
     "wof:name":"Viterinci",
     "wof:parent_id":85684807,
     "wof:placetype":"locality",

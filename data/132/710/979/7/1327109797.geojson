@@ -26,6 +26,12 @@
     "lbl:bbox":"15.83944,44.19417,15.87944,44.23417",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8796195951623: \"f9360959-f080-43f2-b314-059f32e8ea1f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3216006
+        "gn:id":3216006,
+        "ovtr:id":"f9360959-f080-43f2-b314-059f32e8ea1f"
     },
     "wof:country":"HR",
     "wof:geomhash":"e1ccd427fca25817e42c35174751c6fc",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1327109797,
-    "wof:lastmodified":1566646627,
+    "wof:lastmodified":1796066469,
     "wof:name":"Trnovice",
     "wof:parent_id":85684807,
     "wof:placetype":"locality",

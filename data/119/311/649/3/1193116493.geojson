@@ -26,6 +26,12 @@
     "lbl:bbox":"15.92667,43.75639,15.96667,43.79639",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8792786412646: \"3c2bfdf6-2ce5-46de-96d9-5bddde6fa9a9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3213259
+        "gn:id":3213259,
+        "ovtr:id":"3c2bfdf6-2ce5-46de-96d9-5bddde6fa9a9"
     },
     "wof:country":"HR",
     "wof:geomhash":"180093dd07b202fa0fa14347f3e07424",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1193116493,
-    "wof:lastmodified":1566647154,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mandic",
     "wof:parent_id":85684755,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"15.56694,44.13972,15.60694,44.17972",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8658546207705: \"3213075c-8569-41b2-8239-a4769f5300d5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3216119
+        "gn:id":3216119,
+        "ovtr:id":"3213075c-8569-41b2-8239-a4769f5300d5"
     },
     "wof:country":"HR",
     "wof:geomhash":"a6633fa16d7c80f8cc75dc5dc5770ac0",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1259358245,
-    "wof:lastmodified":1566647704,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grubic",
     "wof:parent_id":85684807,
     "wof:placetype":"locality",

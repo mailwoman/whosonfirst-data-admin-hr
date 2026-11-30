@@ -48,6 +48,10 @@
             "citation":"GeoNames row 12508743: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12508743"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8233533073620: \"5fff03d0-28ff-4cc5-9d35-30da2d8ee4bc\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -59,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12508743
+        "gn:id":12508743,
+        "ovtr:id":"5fff03d0-28ff-4cc5-9d35-30da2d8ee4bc"
     },
     "wof:country":"HR",
     "wof:geomhash":"403c4224896fc12fd2993a2be24c6668",
@@ -72,7 +77,7 @@
         }
     ],
     "wof:id":9895029182,
-    "wof:lastmodified":1795932574,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sveti Djuradj",
     "wof:parent_id":85684793,
     "wof:placetype":"locality",

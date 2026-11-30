@@ -26,6 +26,12 @@
     "lbl:bbox":"15.55472,44.15111,15.59472,44.19111",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8497231137134: \"a63b71c8-9f3f-4971-91ef-e5dcf833d4bb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3216122
+        "gn:id":3216122,
+        "ovtr:id":"a63b71c8-9f3f-4971-91ef-e5dcf833d4bb"
     },
     "wof:country":"HR",
     "wof:geomhash":"df9f329e18e88cd635db9b57f0e3da40",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1276845567,
-    "wof:lastmodified":1566646975,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ostric",
     "wof:parent_id":85684807,
     "wof:placetype":"locality",

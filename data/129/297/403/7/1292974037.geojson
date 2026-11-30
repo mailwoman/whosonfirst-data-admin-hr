@@ -26,6 +26,12 @@
     "lbl:bbox":"16.68583,43.48972,16.72583,43.52972",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8753591638330: \"7c1d96f4-f012-43ff-b543-f74d04942c1b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3192184
+        "gn:id":3192184,
+        "ovtr:id":"7c1d96f4-f012-43ff-b543-f74d04942c1b"
     },
     "wof:country":"HR",
     "wof:geomhash":"6f37b2f4badafe9465b467e2751dc1b1",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1292974037,
-    "wof:lastmodified":1566646854,
+    "wof:lastmodified":1796066469,
     "wof:name":"Putisic",
     "wof:parent_id":85684781,
     "wof:placetype":"locality",

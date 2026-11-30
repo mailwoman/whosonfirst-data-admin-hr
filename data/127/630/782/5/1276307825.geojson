@@ -26,6 +26,12 @@
     "lbl:bbox":"15.44472,44.27028,15.48472,44.31028",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8804030968629: \"97b2c77a-8a78-4858-9255-e1bf335795cf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3216385
+        "gn:id":3216385,
+        "ovtr:id":"97b2c77a-8a78-4858-9255-e1bf335795cf"
     },
     "wof:country":"HR",
     "wof:geomhash":"563ad52d7aeadeb4c7949ed4192b8f43",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1276307825,
-    "wof:lastmodified":1566646991,
+    "wof:lastmodified":1796066469,
     "wof:name":"Skiljic",
     "wof:parent_id":85684807,
     "wof:placetype":"locality",

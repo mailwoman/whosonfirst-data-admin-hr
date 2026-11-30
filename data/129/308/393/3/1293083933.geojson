@@ -26,6 +26,12 @@
     "lbl:bbox":"16.67778,43.49917,16.71778,43.53917",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8356085872986: \"5cf7f819-cd6b-4aae-adec-04ffa8bc6385\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3279138
+        "gn:id":3279138,
+        "ovtr:id":"5cf7f819-cd6b-4aae-adec-04ffa8bc6385"
     },
     "wof:country":"HR",
     "wof:geomhash":"7a9efcc7a89016e0d2646830cbdfce24",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1293083933,
-    "wof:lastmodified":1566646793,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pezelj",
     "wof:parent_id":85684781,
     "wof:placetype":"locality",

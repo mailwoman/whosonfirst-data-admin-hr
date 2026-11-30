@@ -26,6 +26,12 @@
     "lbl:bbox":"15.49889,44.14167,15.53889,44.18167",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8356112834578: \"170da678-08fe-4cb4-9c34-d9f27cdd2076\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3216117
+        "gn:id":3216117,
+        "ovtr:id":"170da678-08fe-4cb4-9c34-d9f27cdd2076"
     },
     "wof:country":"HR",
     "wof:geomhash":"098b30df834fd67481b85260cc62487f",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1293254715,
-    "wof:lastmodified":1566646824,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buterin",
     "wof:parent_id":85684807,
     "wof:placetype":"locality",

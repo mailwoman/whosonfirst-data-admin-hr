@@ -27,6 +27,12 @@
     "lbl:bbox":"15.78306,44.43361,15.82306,44.47361",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8874497917019: \"dbe44a35-24bd-4a0b-a7db-6c5b1c98a52c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3220460
+        "gn:id":3220460,
+        "ovtr:id":"dbe44a35-24bd-4a0b-a7db-6c5b1c98a52c"
     },
     "wof:country":"HR",
     "wof:geomhash":"de6aaa7aedef5ad6e5bc7232a53e0b6d",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1343752501,
-    "wof:lastmodified":1566646745,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mirkovic",
     "wof:parent_id":85684737,
     "wof:placetype":"locality",

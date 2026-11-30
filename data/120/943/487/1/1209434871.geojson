@@ -27,6 +27,12 @@
     "lbl:bbox":"15.635,44.65472,15.675,44.69472",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8621915430410: \"7c02818f-ac2c-4ea8-b191-798032b6a0ba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -36,7 +42,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3275570
+        "gn:id":3275570,
+        "ovtr:id":"7c02818f-ac2c-4ea8-b191-798032b6a0ba"
     },
     "wof:country":"HR",
     "wof:geomhash":"32359cc390aff2de420c3acac5ee0d4d",
@@ -47,7 +54,7 @@
         }
     ],
     "wof:id":1209434871,
-    "wof:lastmodified":1566647115,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dopude",
     "wof:parent_id":85633229,
     "wof:placetype":"locality",

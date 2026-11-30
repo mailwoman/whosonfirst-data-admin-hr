@@ -16,6 +16,24 @@
     "lbl:longitude":14.437921,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101751775 name=Slobodna Dr\u017eava Rijeka language=hrv privateuse=variant: \"These are names of the Free State of Fiume, a 1920-1924 state, not names of the city of Rijeka.\"",
+            "property":"name:hrv_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101751775 name=Slobodna Dr\u017eava Rijeka language=srp privateuse=variant: \"These are names of the Free State of Fiume, a 1920-1924 state, not names of the city of Rijeka.\"",
+            "property":"name:srp_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101751775 name=Stato libero di Fiume language=ita privateuse=variant: \"These are names of the Free State of Fiume, a 1920-1924 state, not names of the city of Rijeka.\"",
+            "property":"name:ita_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101751775 name=Estado libre de Fiume language=spa privateuse=variant: \"These are names of the Free State of Fiume, a 1920-1924 state, not names of the city of Rijeka.\"",
+            "property":"name:spa_x_variant"
+        }
+    ],
     "mps:latitude":45.333666,
     "mps:longitude":14.437921,
     "mz:hierarchy_label":1,
@@ -132,9 +150,6 @@
     "name:hrv_x_preferred":[
         "Rijeka"
     ],
-    "name:hrv_x_variant":[
-        "Slobodna Dr\u017eava Rijeka"
-    ],
     "name:hsb_x_preferred":[
         "Rijeka"
     ],
@@ -158,9 +173,6 @@
     ],
     "name:ita_x_preferred":[
         "Fiume"
-    ],
-    "name:ita_x_variant":[
-        "Stato libero di Fiume"
     ],
     "name:jav_x_preferred":[
         "Rijeka"
@@ -264,9 +276,6 @@
     "name:spa_x_preferred":[
         "Rijeka"
     ],
-    "name:spa_x_variant":[
-        "Estado libre de Fiume"
-    ],
     "name:sqi_x_preferred":[
         "Rieka"
     ],
@@ -278,8 +287,7 @@
     ],
     "name:srp_x_variant":[
         "\u0421\u043b\u043e\u0431\u043e\u0434\u043d\u0430 \u0414\u0440\u0436\u0430\u0432\u0430 \u0420\u0438\u0458\u0435\u043a\u0430",
-        "Rijeka",
-        "Slobodna Dr\u017eava Rijeka"
+        "Rijeka"
     ],
     "name:swa_x_preferred":[
         "Rijeka"
@@ -485,7 +493,7 @@
         }
     ],
     "wof:id":101751775,
-    "wof:lastmodified":1690930478,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rijeka",
     "wof:parent_id":85684789,
     "wof:placetype":"locality",

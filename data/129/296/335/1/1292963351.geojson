@@ -26,6 +26,12 @@
     "lbl:bbox":"15.35111,44.01361,15.39111,44.05361",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8169981793136: \"e26567ea-abcb-4862-bd36-916bd100b2f5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3215600
+        "gn:id":3215600,
+        "ovtr:id":"e26567ea-abcb-4862-bd36-916bd100b2f5"
     },
     "wof:country":"HR",
     "wof:geomhash":"db706e7654af92a93226e22f1d92bdaf",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1292963351,
-    "wof:lastmodified":1566646848,
+    "wof:lastmodified":1796066469,
     "wof:name":"Podvrslje",
     "wof:parent_id":85684807,
     "wof:placetype":"locality",

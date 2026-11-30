@@ -26,6 +26,12 @@
     "lbl:bbox":"17.405,43.19639,17.445,43.23639",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8978514541499: \"1da9bb14-9ed3-48c9-b87e-8b139e55e486\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3288415
+        "gn:id":3288415,
+        "ovtr:id":"1da9bb14-9ed3-48c9-b87e-8b139e55e486"
     },
     "wof:country":"HR",
     "wof:geomhash":"104cb86770337624d1fe08424d63c288",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1225828113,
-    "wof:lastmodified":1566647852,
+    "wof:lastmodified":1796066469,
     "wof:name":"Makovac",
     "wof:parent_id":85684781,
     "wof:placetype":"locality",

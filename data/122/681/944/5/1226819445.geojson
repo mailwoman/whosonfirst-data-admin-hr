@@ -26,6 +26,12 @@
     "lbl:bbox":"17.165,43.35972,17.205,43.39972",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8254186985604: \"bd7f923c-9788-4b01-b3a9-43e0f7e1807d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3281280
+        "gn:id":3281280,
+        "ovtr:id":"bd7f923c-9788-4b01-b3a9-43e0f7e1807d"
     },
     "wof:country":"HR",
     "wof:geomhash":"44e019985654a6647f26370638d45e4d",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1226819445,
-    "wof:lastmodified":1566647744,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dudici",
     "wof:parent_id":85684781,
     "wof:placetype":"locality",

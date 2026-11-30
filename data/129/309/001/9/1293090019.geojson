@@ -28,6 +28,12 @@
     "lbl:bbox":"18.16694,45.24667,18.20694,45.28667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8621644885598: \"eff385d6-c407-4b99-8ff4-91dffd7701cd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3199262
+        "gn:id":3199262,
+        "ovtr:id":"eff385d6-c407-4b99-8ff4-91dffd7701cd"
     },
     "wof:country":"HR",
     "wof:geomhash":"093016273934a28894dc6f7a5ffb69ce",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293090019,
-    "wof:lastmodified":1566646784,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hrkanovci Dakovacki",
     "wof:parent_id":85684805,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"15.33361,44.87611,15.37361,44.91611",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8330681507452: \"84726b93-7dcc-4e02-85d3-10a74378c072\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -61,7 +67,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3273006
+        "gn:id":3273006,
+        "ovtr:id":"84726b93-7dcc-4e02-85d3-10a74378c072"
     },
     "wof:country":"HR",
     "wof:geomhash":"96c9aff461954c55d50189b818523e33",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1243157799,
-    "wof:lastmodified":1566647586,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baljevac",
     "wof:parent_id":85684737,
     "wof:placetype":"locality",

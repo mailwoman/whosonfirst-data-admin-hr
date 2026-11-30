@@ -26,6 +26,12 @@
     "lbl:bbox":"15.84389,43.7625,15.88389,43.8025",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8158294162604: \"81a26956-b116-460b-89af-187340c7ce28\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3213255
+        "gn:id":3213255,
+        "ovtr:id":"81a26956-b116-460b-89af-187340c7ce28"
     },
     "wof:country":"HR",
     "wof:geomhash":"b4222b10c0a898cddf1b51b6ba7bd14c",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209601585,
-    "wof:lastmodified":1566647081,
+    "wof:lastmodified":1796066469,
     "wof:name":"Udrazi",
     "wof:parent_id":85633229,
     "wof:placetype":"locality",

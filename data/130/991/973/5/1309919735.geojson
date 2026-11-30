@@ -27,6 +27,12 @@
     "lbl:bbox":"16.82583,45.76944,16.86583,45.80944",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8102746390034: \"7353d737-bd2b-40ca-a8c8-a467c7b9c3eb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3200953
+        "gn:id":3200953,
+        "ovtr:id":"7353d737-bd2b-40ca-a8c8-a467c7b9c3eb"
     },
     "wof:country":"HR",
     "wof:geomhash":"6ae8451ca247482f6b82e6cda545c8be",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1309919735,
-    "wof:lastmodified":1566647426,
+    "wof:lastmodified":1796066469,
     "wof:name":"Durdic",
     "wof:parent_id":85684753,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"15.61167,45.06944,15.65167,45.10944",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8879449649604: \"c02d9a71-37a3-476c-9821-8e3ecb3b0fed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3201452
+        "gn:id":3201452,
+        "ovtr:id":"c02d9a71-37a3-476c-9821-8e3ecb3b0fed"
     },
     "wof:country":"HR",
     "wof:geomhash":"e0ca5f12de69d6eeb11a0853f6f29c6c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293685867,
-    "wof:lastmodified":1566646831,
+    "wof:lastmodified":1796066469,
     "wof:name":"Donji Lagevac",
     "wof:parent_id":85684819,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"18.9925,45.1625,19.0325,45.2025",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8761728058901: \"ba7ae52f-9739-42e2-8f38-b3e91053ce6d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3202108
+        "gn:id":3202108,
+        "ovtr:id":"ba7ae52f-9739-42e2-8f38-b3e91053ce6d"
     },
     "wof:country":"HR",
     "wof:geomhash":"f39e6bd8dfd579c2e0de9d895a5ea8c9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209280659,
-    "wof:lastmodified":1566647110,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deletovci",
     "wof:parent_id":85633229,
     "wof:placetype":"locality",

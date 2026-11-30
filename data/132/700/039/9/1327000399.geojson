@@ -27,6 +27,12 @@
     "lbl:bbox":"16.63056,43.58833,16.67056,43.62833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8750858902500: \"add6f59a-81a9-430b-90d7-771c564ce5b3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3197055
+        "gn:id":3197055,
+        "ovtr:id":"add6f59a-81a9-430b-90d7-771c564ce5b3"
     },
     "wof:country":"HR",
     "wof:geomhash":"665b5b41a42c1fc77adbddaf5e53f515",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1327000399,
-    "wof:lastmodified":1566646529,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krusvar",
     "wof:parent_id":85684781,
     "wof:placetype":"locality",

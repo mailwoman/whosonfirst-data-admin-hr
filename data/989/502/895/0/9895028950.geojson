@@ -46,6 +46,10 @@
             "citation":"GeoNames row 12047471: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12047471"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8255702317274: \"bcb07ca5-adb3-4a04-a027-7ba04293c264\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12047471
+        "gn:id":12047471,
+        "ovtr:id":"bcb07ca5-adb3-4a04-a027-7ba04293c264"
     },
     "wof:country":"HR",
     "wof:geomhash":"e71d0f35b486bbf1c4912d915650968c",
@@ -70,7 +75,7 @@
         }
     ],
     "wof:id":9895028950,
-    "wof:lastmodified":1795932574,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rasti\u0107i",
     "wof:parent_id":85684781,
     "wof:placetype":"locality",

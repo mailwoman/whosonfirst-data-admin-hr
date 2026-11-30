@@ -26,6 +26,12 @@
     "lbl:bbox":"15.86222,44.12389,15.90222,44.16389",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8392619020266: \"73127739-113f-4eff-b54a-b370c243912d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3215106
+        "gn:id":3215106,
+        "ovtr:id":"73127739-113f-4eff-b54a-b370c243912d"
     },
     "wof:country":"HR",
     "wof:geomhash":"200a45fd764b0b848347e2c86b5ebc85",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1226725117,
-    "wof:lastmodified":1566647739,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bundalo",
     "wof:parent_id":85684807,
     "wof:placetype":"locality",

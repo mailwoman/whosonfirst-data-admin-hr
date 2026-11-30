@@ -27,6 +27,12 @@
     "lbl:bbox":"17.85917,45.23611,17.89917,45.27611",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8879498470474: \"667453c1-fe54-4e9e-890b-dbb5e6804769\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3238876
+        "gn:id":3238876,
+        "ovtr:id":"667453c1-fe54-4e9e-890b-dbb5e6804769"
     },
     "wof:country":"HR",
     "wof:geomhash":"8bf34748ecf0ad3e9c44a16a12397e7d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344238099,
-    "wof:lastmodified":1566646673,
+    "wof:lastmodified":1796066469,
     "wof:name":"Brgani",
     "wof:parent_id":85684763,
     "wof:placetype":"locality",

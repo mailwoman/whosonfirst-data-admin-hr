@@ -26,6 +26,12 @@
     "lbl:bbox":"15.74194,44.15444,15.78194,44.19444",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8479889432309: \"1de9019d-44cf-4a2e-8fd7-2a24caff1818\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3215997
+        "gn:id":3215997,
+        "ovtr:id":"1de9019d-44cf-4a2e-8fd7-2a24caff1818"
     },
     "wof:country":"HR",
     "wof:geomhash":"b058ffc61e7b8ab2347555723fc4ea62",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1259445451,
-    "wof:lastmodified":1566647726,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gugleta",
     "wof:parent_id":85684807,
     "wof:placetype":"locality",

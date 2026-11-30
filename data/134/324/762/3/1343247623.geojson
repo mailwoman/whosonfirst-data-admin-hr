@@ -26,6 +26,12 @@
     "lbl:bbox":"15.53861,44.48194,15.57861,44.52194",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8115892430530: \"0d324008-6e33-4fb3-8c4e-5eb39168eda7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3217221
+        "gn:id":3217221,
+        "ovtr:id":"0d324008-6e33-4fb3-8c4e-5eb39168eda7"
     },
     "wof:country":"HR",
     "wof:geomhash":"4e61c9bb9d3027a702fcaafdcd9323ed",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1343247623,
-    "wof:lastmodified":1566646685,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dakovici",
     "wof:parent_id":85684737,
     "wof:placetype":"locality",

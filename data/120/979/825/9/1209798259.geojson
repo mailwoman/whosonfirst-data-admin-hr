@@ -26,6 +26,12 @@
     "lbl:bbox":"16.72917,43.61194,16.76917,43.65194",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8232354339014: \"512cddfb-95a3-4e67-aef5-fe53f7f4bd50\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3279053
+        "gn:id":3279053,
+        "ovtr:id":"512cddfb-95a3-4e67-aef5-fe53f7f4bd50"
     },
     "wof:country":"HR",
     "wof:geomhash":"869d1c344169c2a3d866871467aaac10",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209798259,
-    "wof:lastmodified":1566647047,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zabrde",
     "wof:parent_id":85684781,
     "wof:placetype":"locality",

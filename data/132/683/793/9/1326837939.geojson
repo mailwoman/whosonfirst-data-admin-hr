@@ -27,6 +27,12 @@
     "lbl:bbox":"18.40194,42.49639,18.44194,42.53639",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8974109578082: \"791e350c-8753-4519-9c74-ed0955ade875\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3263424
+        "gn:id":3263424,
+        "ovtr:id":"791e350c-8753-4519-9c74-ed0955ade875"
     },
     "wof:country":"HR",
     "wof:geomhash":"45be49d4f1f5a351b5078be9a4c4ed85",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1326837939,
-    "wof:lastmodified":1566646603,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gornja Vodovoda",
     "wof:parent_id":85684775,
     "wof:placetype":"locality",

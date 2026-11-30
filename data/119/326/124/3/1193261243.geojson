@@ -27,6 +27,12 @@
     "lbl:bbox":"16.84333,43.41622,16.88333,43.45622",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8518703362187: \"7c5bde9c-dc11-4c8a-aa45-b3339242fe6d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3193022
+        "gn:id":3193022,
+        "ovtr:id":"7c5bde9c-dc11-4c8a-aa45-b3339242fe6d"
     },
     "wof:country":"HR",
     "wof:geomhash":"5919584316f088ca086aac80b2831a49",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1193261243,
-    "wof:lastmodified":1566647158,
+    "wof:lastmodified":1796066469,
     "wof:name":"Podgrage",
     "wof:parent_id":85684781,
     "wof:placetype":"locality",

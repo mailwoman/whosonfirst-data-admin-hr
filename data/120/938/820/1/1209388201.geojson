@@ -26,6 +26,12 @@
     "lbl:bbox":"17.20333,43.31028,17.24333,43.35028",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8310415166779: \"2064326f-2309-4824-9df5-bd6ddc9aec4f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3280912
+        "gn:id":3280912,
+        "ovtr:id":"2064326f-2309-4824-9df5-bd6ddc9aec4f"
     },
     "wof:country":"HR",
     "wof:geomhash":"b80545037542ee90a067bf1787d55af9",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209388201,
-    "wof:lastmodified":1566647014,
+    "wof:lastmodified":1796066469,
     "wof:name":"Radalji",
     "wof:parent_id":85633229,
     "wof:placetype":"locality",

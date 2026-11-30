@@ -27,6 +27,12 @@
     "lbl:bbox":"15.98444,46.20167,16.02444,46.24167",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8556810015314: \"f4732368-326e-48c8-a970-add758228549\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3215708
+        "gn:id":3215708,
+        "ovtr:id":"f4732368-326e-48c8-a970-add758228549"
     },
     "wof:country":"HR",
     "wof:geomhash":"36487414cdac97f6d840ddbcad319c56",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1226514803,
-    "wof:lastmodified":1566647773,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rinkovac",
     "wof:parent_id":85684835,
     "wof:placetype":"locality",

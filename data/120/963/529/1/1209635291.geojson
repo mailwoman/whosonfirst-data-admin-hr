@@ -27,6 +27,12 @@
     "lbl:bbox":"15.59361,44.41556,15.63361,44.45556",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8561931764540: \"49e6148a-730b-4b35-9de4-7e2d54d584d8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -36,7 +42,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3217038
+        "gn:id":3217038,
+        "ovtr:id":"49e6148a-730b-4b35-9de4-7e2d54d584d8"
     },
     "wof:country":"HR",
     "wof:geomhash":"feb6f2f94e0ad1b83ff98f31dc55647d",
@@ -47,7 +54,7 @@
         }
     ],
     "wof:id":1209635291,
-    "wof:lastmodified":1566647033,
+    "wof:lastmodified":1796066469,
     "wof:name":"Trkulji",
     "wof:parent_id":85633229,
     "wof:placetype":"locality",

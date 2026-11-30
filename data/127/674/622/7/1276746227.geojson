@@ -26,6 +26,12 @@
     "lbl:bbox":"16.56194,43.74972,16.60194,43.78972",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8969101002049: \"93a18514-2ccb-4c73-be0d-464d34ae2c92\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3277035
+        "gn:id":3277035,
+        "ovtr:id":"93a18514-2ccb-4c73-be0d-464d34ae2c92"
     },
     "wof:country":"HR",
     "wof:geomhash":"1743211bd0b00586d6403bdb3e2a5442",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1276746227,
-    "wof:lastmodified":1566646916,
+    "wof:lastmodified":1796066469,
     "wof:name":"Loncani",
     "wof:parent_id":85684781,
     "wof:placetype":"locality",

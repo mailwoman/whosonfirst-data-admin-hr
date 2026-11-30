@@ -26,6 +26,12 @@
     "lbl:bbox":"15.75278,45.15639,15.79278,45.19639",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8953942330926: \"9fed89c1-d2b8-4fd3-bb19-db964d77a775\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3279956
+        "gn:id":3279956,
+        "ovtr:id":"9fed89c1-d2b8-4fd3-bb19-db964d77a775"
     },
     "wof:country":"HR",
     "wof:geomhash":"8f143ca860a8a6c389d89833d8f558c4",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1225849929,
-    "wof:lastmodified":1566647856,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mededi",
     "wof:parent_id":85684819,
     "wof:placetype":"locality",

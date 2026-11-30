@@ -27,6 +27,12 @@
     "lbl:bbox":"15.06472,44.50611,15.10472,44.54611",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8695471877318: \"7b7515d0-c90e-41db-b5df-d99027bffee2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3217304
+        "gn:id":3217304,
+        "ovtr:id":"7b7515d0-c90e-41db-b5df-d99027bffee2"
     },
     "wof:country":"HR",
     "wof:geomhash":"6526b0c1ba47f864ff3ce996765e92d3",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1226136027,
-    "wof:lastmodified":1566647804,
+    "wof:lastmodified":1796066469,
     "wof:name":"Drivisica",
     "wof:parent_id":85684737,
     "wof:placetype":"locality",

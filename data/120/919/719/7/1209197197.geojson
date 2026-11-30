@@ -26,6 +26,12 @@
     "lbl:bbox":"16.60472,43.7675,16.64472,43.8075",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8766119442174: \"f42cc491-1e57-4a65-a56a-f8a3bceb1e46\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3276960
+        "gn:id":3276960,
+        "ovtr:id":"f42cc491-1e57-4a65-a56a-f8a3bceb1e46"
     },
     "wof:country":"HR",
     "wof:geomhash":"1c4730f2836255d1208e9eefc3d54935",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209197197,
-    "wof:lastmodified":1566647106,
+    "wof:lastmodified":1796066469,
     "wof:name":"Donji Dapici",
     "wof:parent_id":85633229,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"15.39028,44.75222,15.43028,44.79222",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8280698249816: \"5f1df0e1-9bcb-4916-99df-22b996a450f1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3271213
+        "gn:id":3271213,
+        "ovtr:id":"5f1df0e1-9bcb-4916-99df-22b996a450f1"
     },
     "wof:country":"HR",
     "wof:geomhash":"d33ddd270b67c845e997f44cb03df71a",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1343352345,
-    "wof:lastmodified":1566646707,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grahovcevo Selo",
     "wof:parent_id":85684737,
     "wof:placetype":"locality",

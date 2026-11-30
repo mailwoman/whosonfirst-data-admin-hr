@@ -46,6 +46,10 @@
             "citation":"GeoNames row 12047477: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12047477"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8313250081565: \"11a24ef2-bf03-4099-a6e5-416226036bb1\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12047477
+        "gn:id":12047477,
+        "ovtr:id":"11a24ef2-bf03-4099-a6e5-416226036bb1"
     },
     "wof:country":"HR",
     "wof:geomhash":"7fc9d99e523e43000ddcff86230ee684",
@@ -70,7 +75,7 @@
         }
     ],
     "wof:id":9895028953,
-    "wof:lastmodified":1795932574,
+    "wof:lastmodified":1796066469,
     "wof:name":"Donja Kru\u0161\u010dica",
     "wof:parent_id":85684785,
     "wof:placetype":"locality",

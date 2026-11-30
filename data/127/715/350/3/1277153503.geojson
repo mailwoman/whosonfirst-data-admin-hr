@@ -26,6 +26,12 @@
     "lbl:bbox":"15.94806,44.06528,15.98806,44.10528",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8577507030509: \"7213485e-4d2a-4689-a2d9-b134c3973feb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3215058
+        "gn:id":3215058,
+        "ovtr:id":"7213485e-4d2a-4689-a2d9-b134c3973feb"
     },
     "wof:country":"HR",
     "wof:geomhash":"54b42216c737cd4c77b1b9f29e735501",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1277153503,
-    "wof:lastmodified":1566646948,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zezelj",
     "wof:parent_id":85684755,
     "wof:placetype":"locality",

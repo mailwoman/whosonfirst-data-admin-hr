@@ -26,6 +26,12 @@
     "lbl:bbox":"15.19611,44.19056,15.23611,44.23056",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8459243698946: \"b353b28b-8dc1-4531-8280-9d8a84cb079f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3216440
+        "gn:id":3216440,
+        "ovtr:id":"b353b28b-8dc1-4531-8280-9d8a84cb079f"
     },
     "wof:country":"HR",
     "wof:geomhash":"bc32896ca758e4236e97da60a0111ee9",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1293849499,
-    "wof:lastmodified":1566646811,
+    "wof:lastmodified":1796066469,
     "wof:name":"Prorokovic",
     "wof:parent_id":85684807,
     "wof:placetype":"locality",

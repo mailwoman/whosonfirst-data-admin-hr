@@ -27,6 +27,12 @@
     "lbl:bbox":"17.15306,45.25194,17.19306,45.29194",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8512587915125: \"344ccf92-ef79-4974-b60e-ae284f0ce9dd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3196822
+        "gn:id":3196822,
+        "ovtr:id":"344ccf92-ef79-4974-b60e-ae284f0ce9dd"
     },
     "wof:country":"HR",
     "wof:geomhash":"de37ed9240a7acfee1b5d5631fe1e593",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226155723,
-    "wof:lastmodified":1566647819,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lagevac",
     "wof:parent_id":85684749,
     "wof:placetype":"locality",

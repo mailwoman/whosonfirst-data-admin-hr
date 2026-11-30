@@ -27,6 +27,12 @@
     "lbl:bbox":"18.4225,42.45083,18.4625,42.49083",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8743143653629: \"09eedbc1-6c55-4628-b90e-5a4ae459751e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3338824
+        "gn:id":3338824,
+        "ovtr:id":"09eedbc1-6c55-4628-b90e-5a4ae459751e"
     },
     "wof:country":"HR",
     "wof:geomhash":"10e35db163325c621939ba293ae0fde2",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1310417661,
-    "wof:lastmodified":1566647215,
+    "wof:lastmodified":1796066469,
     "wof:name":"Donji Durinici",
     "wof:parent_id":85684775,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"15.47139,44.29972,15.51139,44.33972",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8088992107178: \"59795fef-ed92-4c8d-abe1-6e330c7f7554\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3216396
+        "gn:id":3216396,
+        "ovtr:id":"59795fef-ed92-4c8d-abe1-6e330c7f7554"
     },
     "wof:country":"HR",
     "wof:geomhash":"e1ef55773f32ed7cf2d366243e8d38b4",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1293254759,
-    "wof:lastmodified":1566646825,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jurlina",
     "wof:parent_id":85684807,
     "wof:placetype":"locality",

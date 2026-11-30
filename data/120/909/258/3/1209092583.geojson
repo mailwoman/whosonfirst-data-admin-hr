@@ -28,6 +28,12 @@
     "lbl:bbox":"15.82194,43.92694,15.86194,43.96694",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8913006275762: \"d957cb46-1590-46fd-9909-58e088690d39\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3202047
+        "gn:id":3202047,
+        "ovtr:id":"d957cb46-1590-46fd-9909-58e088690d39"
     },
     "wof:country":"HR",
     "wof:geomhash":"f876ffe1b5d8dfcd663e5f3317c8b68b",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209092583,
-    "wof:lastmodified":1566647010,
+    "wof:lastmodified":1796066469,
     "wof:name":"Devrske",
     "wof:parent_id":85633229,
     "wof:placetype":"locality",

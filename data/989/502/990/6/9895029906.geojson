@@ -48,6 +48,10 @@
             "citation":"GeoNames row 12509734: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12509734"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8019405470047: \"e3bb948d-6113-4d55-b043-8261f8e74a45\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -59,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12509734
+        "gn:id":12509734,
+        "ovtr:id":"e3bb948d-6113-4d55-b043-8261f8e74a45"
     },
     "wof:country":"HR",
     "wof:geomhash":"9208da43ac1cf905bd6e619f1a3764cc",
@@ -72,7 +77,7 @@
         }
     ],
     "wof:id":9895029906,
-    "wof:lastmodified":1795932574,
+    "wof:lastmodified":1796066469,
     "wof:name":"Djivan",
     "wof:parent_id":85684765,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"16.48,45.86333,16.52,45.90333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8519798886134: \"e4594d79-93e0-421d-9a90-5d0fab4d79e3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3186966
+        "gn:id":3186966,
+        "ovtr:id":"e4594d79-93e0-421d-9a90-5d0fab4d79e3"
     },
     "wof:country":"HR",
     "wof:geomhash":"a29fba699001706204621a5d76805c4f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343323759,
-    "wof:lastmodified":1566646706,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zabrge",
     "wof:parent_id":85684765,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"15.64306,45.45639,15.68306,45.49639",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8398727025897: \"4f242285-8d32-4a95-aed5-dadfb3662b34\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3215090
+        "gn:id":3215090,
+        "ovtr:id":"4f242285-8d32-4a95-aed5-dadfb3662b34"
     },
     "wof:country":"HR",
     "wof:geomhash":"a72a670b90cb476b09d388796c6ca257",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1293611943,
-    "wof:lastmodified":1566646825,
+    "wof:lastmodified":1796066469,
     "wof:name":"Brodani",
     "wof:parent_id":85684819,
     "wof:placetype":"locality",

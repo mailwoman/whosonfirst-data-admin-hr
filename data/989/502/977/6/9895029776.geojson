@@ -48,6 +48,10 @@
             "citation":"GeoNames row 12509547: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12509547"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8794395341039: \"22e5eecc-3e78-46fd-b965-b3efd588b9ba\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -59,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12509547
+        "gn:id":12509547,
+        "ovtr:id":"22e5eecc-3e78-46fd-b965-b3efd588b9ba"
     },
     "wof:country":"HR",
     "wof:geomhash":"8b4dcbc57386295d6a7e69edcf847164",
@@ -72,7 +77,7 @@
         }
     ],
     "wof:id":9895029776,
-    "wof:lastmodified":1795932574,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novi Djurdjic",
     "wof:parent_id":85684799,
     "wof:placetype":"locality",

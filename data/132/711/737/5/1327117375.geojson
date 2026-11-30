@@ -26,6 +26,12 @@
     "lbl:bbox":"16.53583,43.58194,16.57583,43.62194",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8115849830557: \"6094bcd0-0ed1-40b1-90a2-8b7701301a1f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3282721
+        "gn:id":3282721,
+        "ovtr:id":"6094bcd0-0ed1-40b1-90a2-8b7701301a1f"
     },
     "wof:country":"HR",
     "wof:geomhash":"13a40d48b267a662df299f0dacd52f2c",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1327117375,
-    "wof:lastmodified":1566646631,
+    "wof:lastmodified":1796066469,
     "wof:name":"Strizrep",
     "wof:parent_id":85684781,
     "wof:placetype":"locality",

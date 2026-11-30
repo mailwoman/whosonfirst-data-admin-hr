@@ -26,6 +26,12 @@
     "lbl:bbox":"16.53611,43.80278,16.57611,43.84278",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8238084001693: \"8f8ad435-6454-4a56-a4f4-9ec355b9cb27\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3277049
+        "gn:id":3277049,
+        "ovtr:id":"8f8ad435-6454-4a56-a4f4-9ec355b9cb27"
     },
     "wof:country":"HR",
     "wof:geomhash":"952f18fb3b85ea89c513fc06c51427db",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1310475111,
-    "wof:lastmodified":1566647225,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ogrebici",
     "wof:parent_id":85684781,
     "wof:placetype":"locality",

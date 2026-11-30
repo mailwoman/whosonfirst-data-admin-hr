@@ -27,6 +27,12 @@
     "lbl:bbox":"16.595,46.05583,16.635,46.09583",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8056685867235: \"5279df82-fd27-4437-a6dd-68faaa597ec6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3215862
+        "gn:id":3215862,
+        "ovtr:id":"5279df82-fd27-4437-a6dd-68faaa597ec6"
     },
     "wof:country":"HR",
     "wof:geomhash":"74c4b24adce96040c6ea7e827632b41e",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1259902163,
-    "wof:lastmodified":1566647669,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pobrdani",
     "wof:parent_id":85684799,
     "wof:placetype":"locality",

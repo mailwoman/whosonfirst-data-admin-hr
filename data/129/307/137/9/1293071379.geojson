@@ -26,6 +26,12 @@
     "lbl:bbox":"16.61611,43.62194,16.65611,43.66194",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8563389421924: \"2d4f5c12-009b-4f8b-92f5-fc26ae028e18\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3280471
+        "gn:id":3280471,
+        "ovtr:id":"2d4f5c12-009b-4f8b-92f5-fc26ae028e18"
     },
     "wof:country":"HR",
     "wof:geomhash":"87c790071afb80a10e4c27853b3e0ca4",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1293071379,
-    "wof:lastmodified":1566646777,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cidovic",
     "wof:parent_id":85684781,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"17.19833,43.39611,17.23833,43.43611",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8647949324245: \"b5807845-7e28-4b9e-8c6d-5f2f336fb7a0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3281536
+        "gn:id":3281536,
+        "ovtr:id":"b5807845-7e28-4b9e-8c6d-5f2f336fb7a0"
     },
     "wof:country":"HR",
     "wof:geomhash":"ed11f86c5a66d46215864f0e4857ea59",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1343332011,
-    "wof:lastmodified":1566646720,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dogici",
     "wof:parent_id":85684781,
     "wof:placetype":"locality",

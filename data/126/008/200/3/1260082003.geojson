@@ -27,6 +27,12 @@
     "lbl:bbox":"17.38556,42.76556,17.42556,42.80556",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8886184356523: \"eb89eadb-59d1-4a66-bf62-d9fd28086778\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3287918
+        "gn:id":3287918,
+        "ovtr:id":"eb89eadb-59d1-4a66-bf62-d9fd28086778"
     },
     "wof:country":"HR",
     "wof:geomhash":"c19780c0d5dae5d9824412ea9bb89ff4",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1260082003,
-    "wof:lastmodified":1566647177,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tatinjica",
     "wof:parent_id":85684785,
     "wof:placetype":"locality",

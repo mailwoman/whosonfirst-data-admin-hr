@@ -46,6 +46,10 @@
             "citation":"GeoNames row 12047481: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12047481"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8534801600333: \"26c987f9-114b-43a6-8653-6bb306936be6\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12047481
+        "gn:id":12047481,
+        "ovtr:id":"26c987f9-114b-43a6-8653-6bb306936be6"
     },
     "wof:country":"HR",
     "wof:geomhash":"a3f00713b195cdd2a4c4bee99c091bf3",
@@ -70,7 +75,7 @@
         }
     ],
     "wof:id":9895028956,
-    "wof:lastmodified":1795932574,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vela Stiniva",
     "wof:parent_id":85684781,
     "wof:placetype":"locality",

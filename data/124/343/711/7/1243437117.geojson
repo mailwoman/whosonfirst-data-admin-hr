@@ -26,6 +26,12 @@
     "lbl:bbox":"16.51528,43.54972,16.55528,43.58972",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8714701111307: \"9eedbf2d-bcb1-42a6-94d6-b18a75fee83e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3281254
+        "gn:id":3281254,
+        "ovtr:id":"9eedbf2d-bcb1-42a6-94d6-b18a75fee83e"
     },
     "wof:country":"HR",
     "wof:geomhash":"25d5a07bed584743a1deac166d1620ed",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1243437117,
-    "wof:lastmodified":1566647653,
+    "wof:lastmodified":1796066469,
     "wof:name":"Milhovilovici",
     "wof:parent_id":85684781,
     "wof:placetype":"locality",

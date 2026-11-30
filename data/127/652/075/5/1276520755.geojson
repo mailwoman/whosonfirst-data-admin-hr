@@ -26,6 +26,12 @@
     "lbl:bbox":"17.22167,43.44389,17.26167,43.48389",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8268687411725: \"3f80a040-b0bd-42f5-b010-7c4c77d39515\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3282285
+        "gn:id":3282285,
+        "ovtr:id":"3f80a040-b0bd-42f5-b010-7c4c77d39515"
     },
     "wof:country":"HR",
     "wof:geomhash":"4323504a39f0e597dff51102e562c31a",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1276520755,
-    "wof:lastmodified":1566646983,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dereci",
     "wof:parent_id":85684781,
     "wof:placetype":"locality",

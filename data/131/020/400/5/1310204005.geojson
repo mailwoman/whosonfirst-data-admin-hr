@@ -27,6 +27,12 @@
     "lbl:bbox":"15.6225,45.07583,15.6625,45.11583",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8944907592447: \"6117c627-a81b-4fa3-be87-6eb7cf8d054d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3199982
+        "gn:id":3199982,
+        "ovtr:id":"6117c627-a81b-4fa3-be87-6eb7cf8d054d"
     },
     "wof:country":"HR",
     "wof:geomhash":"7c33bc6c75d8e7ac270e561427f8f886",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310204005,
-    "wof:lastmodified":1566647250,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gornji Lagevac",
     "wof:parent_id":85684819,
     "wof:placetype":"locality",

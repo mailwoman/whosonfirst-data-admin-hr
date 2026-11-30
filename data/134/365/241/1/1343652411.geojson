@@ -26,6 +26,12 @@
     "lbl:bbox":"14.95972,44.62667,14.99972,44.66667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8504722011144: \"3f0fbd35-424b-42c7-bafb-15656ce51080\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3217634
+        "gn:id":3217634,
+        "ovtr:id":"3f0fbd35-424b-42c7-bafb-15656ce51080"
     },
     "wof:country":"HR",
     "wof:geomhash":"09c3867e48dfd887a86b8d060d27c20b",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1343652411,
-    "wof:lastmodified":1566646641,
+    "wof:lastmodified":1796066469,
     "wof:name":"Starcevica Podi",
     "wof:parent_id":85684737,
     "wof:placetype":"locality",

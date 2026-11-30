@@ -26,6 +26,12 @@
     "lbl:bbox":"16.54111,43.81167,16.58111,43.85167",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8228483630208: \"08d85910-a0c5-49e3-b1bc-4b516f48f035\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3277054
+        "gn:id":3277054,
+        "ovtr:id":"08d85910-a0c5-49e3-b1bc-4b516f48f035"
     },
     "wof:country":"HR",
     "wof:geomhash":"222492f95d71fd39d5482348fd78132d",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1343940785,
-    "wof:lastmodified":1566646714,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nenadic",
     "wof:parent_id":85684781,
     "wof:placetype":"locality",

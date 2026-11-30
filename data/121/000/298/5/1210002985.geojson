@@ -27,6 +27,12 @@
     "lbl:bbox":"15.78028,43.87611,15.82028,43.91611",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8949214872796: \"f96033f4-8a43-4e3d-beb2-e8683560419e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3196821
+        "gn:id":3196821,
+        "ovtr:id":"f96033f4-8a43-4e3d-beb2-e8683560419e"
     },
     "wof:country":"HR",
     "wof:geomhash":"5c3a56291c77a6accd526cb4ccd087d0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1210002985,
-    "wof:lastmodified":1566647120,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lagevci",
     "wof:parent_id":85684755,
     "wof:placetype":"locality",

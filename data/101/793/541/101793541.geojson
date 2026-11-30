@@ -15,6 +15,13 @@
     "lbl:longitude":15.549104,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3345300: \"Karlovac\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3345300"
+        }
+    ],
     "mps:latitude":45.490732,
     "mps:longitude":15.549104,
     "mz:hierarchy_label":1,
@@ -381,7 +388,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3198259,
+        "gn:id":3345300,
         "gp:id":848357,
         "qs_pg:id":491942,
         "wd:id":"Q3617",
@@ -405,7 +412,7 @@
         }
     ],
     "wof:id":101793541,
-    "wof:lastmodified":1690930453,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karlovac",
     "wof:parent_id":85684819,
     "wof:placetype":"locality",

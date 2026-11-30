@@ -46,6 +46,10 @@
             "citation":"GeoNames row 12047472: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12047472"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8340854370160: \"bc448ed6-d1ae-4bcb-93a2-6386a66e2e1a\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12047472
+        "gn:id":12047472,
+        "ovtr:id":"bc448ed6-d1ae-4bcb-93a2-6386a66e2e1a"
     },
     "wof:country":"HR",
     "wof:geomhash":"e1fa442b89be63f977eba02152ec512b",
@@ -70,7 +75,7 @@
         }
     ],
     "wof:id":9895028951,
-    "wof:lastmodified":1795932574,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vela Prapratna",
     "wof:parent_id":85684775,
     "wof:placetype":"locality",

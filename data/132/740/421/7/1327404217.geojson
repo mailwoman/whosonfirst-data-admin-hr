@@ -26,6 +26,12 @@
     "lbl:bbox":"16.63,43.79444,16.67,43.83444",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8611761966206: \"3ddaf408-3d1c-4c7f-b441-9ab496db9c9d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3277838
+        "gn:id":3277838,
+        "ovtr:id":"3ddaf408-3d1c-4c7f-b441-9ab496db9c9d"
     },
     "wof:country":"HR",
     "wof:geomhash":"ffd5f61a7ec75e61be2123971c377d4e",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1327404217,
-    "wof:lastmodified":1566646568,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gornji Dapici",
     "wof:parent_id":85684781,
     "wof:placetype":"locality",

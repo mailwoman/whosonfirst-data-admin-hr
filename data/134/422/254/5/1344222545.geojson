@@ -26,6 +26,12 @@
     "lbl:bbox":"15.34444,44.32806,15.38444,44.36806",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8604034017053: \"1d536bed-4f89-4d31-ba71-cf140230eee2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3216825
+        "gn:id":3216825,
+        "ovtr:id":"1d536bed-4f89-4d31-ba71-cf140230eee2"
     },
     "wof:country":"HR",
     "wof:geomhash":"c571b27b91dc4818ee462d513a85ecb2",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1344222545,
-    "wof:lastmodified":1566646659,
+    "wof:lastmodified":1796066469,
     "wof:name":"Matjasica",
     "wof:parent_id":85684807,
     "wof:placetype":"locality",

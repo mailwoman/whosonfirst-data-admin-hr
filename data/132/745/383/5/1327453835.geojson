@@ -26,6 +26,12 @@
     "lbl:bbox":"15.05111,44.88306,15.09111,44.92306",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8508458991612: \"3660bf33-2b05-4d8d-a2f1-7142490ebfc2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3274466
+        "gn:id":3274466,
+        "ovtr:id":"3660bf33-2b05-4d8d-a2f1-7142490ebfc2"
     },
     "wof:country":"HR",
     "wof:geomhash":"c6808f55881bf46625fcc2546e9769c4",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1327453835,
-    "wof:lastmodified":1566646630,
+    "wof:lastmodified":1796066469,
     "wof:name":"Domine",
     "wof:parent_id":85684737,
     "wof:placetype":"locality",

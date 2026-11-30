@@ -27,6 +27,12 @@
     "lbl:bbox":"17.84056,42.76389,17.88056,42.80389",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8636642983161: \"78b517f7-bbb9-4b5d-9132-2e95d0f1db69\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -36,7 +42,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3261752
+        "gn:id":3261752,
+        "ovtr:id":"78b517f7-bbb9-4b5d-9132-2e95d0f1db69"
     },
     "wof:country":"HR",
     "wof:geomhash":"a17b4afe1618350db8bac77637598def",
@@ -47,7 +54,7 @@
         }
     ],
     "wof:id":1209422575,
-    "wof:lastmodified":1566647103,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sladenovici",
     "wof:parent_id":85633229,
     "wof:placetype":"locality",

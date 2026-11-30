@@ -27,6 +27,12 @@
     "lbl:bbox":"16.44333,46.03639,16.48333,46.07639",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8611979972100: \"6ab21ee5-b2f9-4dba-ad0b-160eb92ec0db\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -99,7 +105,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3215843
+        "gn:id":3215843,
+        "ovtr:id":"6ab21ee5-b2f9-4dba-ad0b-160eb92ec0db"
     },
     "wof:country":"HR",
     "wof:geomhash":"54136396f5c65d09d38940511524d3ed",
@@ -112,7 +119,7 @@
         }
     ],
     "wof:id":1343850717,
-    "wof:lastmodified":1566646689,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mega",
     "wof:parent_id":85684799,
     "wof:placetype":"locality",

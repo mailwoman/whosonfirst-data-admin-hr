@@ -26,6 +26,12 @@
     "lbl:bbox":"15.11611,44.24194,15.15611,44.28194",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8673405469647: \"a841f6fe-a652-4299-a161-fee693ef2e26\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3216548
+        "gn:id":3216548,
+        "ovtr:id":"a841f6fe-a652-4299-a161-fee693ef2e26"
     },
     "wof:country":"HR",
     "wof:geomhash":"8819f93c7a933604d469708d3d7afe4d",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1344020609,
-    "wof:lastmodified":1566646729,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krstovici",
     "wof:parent_id":85684807,
     "wof:placetype":"locality",

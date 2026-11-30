@@ -48,6 +48,10 @@
             "citation":"GeoNames row 12510391: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12510391"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8138089581504: \"9b440269-d718-42c4-8c3a-cfb66eda3c6c\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -59,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12510391
+        "gn:id":12510391,
+        "ovtr:id":"9b440269-d718-42c4-8c3a-cfb66eda3c6c"
     },
     "wof:country":"HR",
     "wof:geomhash":"d56da00003eb2e446ab0e0a2274fcaaa",
@@ -72,7 +77,7 @@
         }
     ],
     "wof:id":9895030464,
-    "wof:lastmodified":1795932574,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pajkovi\u0107i",
     "wof:parent_id":85684829,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"13.56145,45.37123,13.60145,45.41123",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8825048260582: \"a4cebf20-997c-4631-bf12-895d17a965f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3216032
+        "gn:id":3216032,
+        "ovtr:id":"a4cebf20-997c-4631-bf12-895d17a965f6"
     },
     "wof:country":"HR",
     "wof:geomhash":"0649d1a5d2d6d716aaad023c330c5c17",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326554399,
-    "wof:lastmodified":1566646605,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gornji Babici",
     "wof:parent_id":85684829,
     "wof:placetype":"locality",

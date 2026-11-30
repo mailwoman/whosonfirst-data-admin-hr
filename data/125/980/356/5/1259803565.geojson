@@ -28,6 +28,12 @@
     "lbl:bbox":"15.51139,44.49528,15.55139,44.53528",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8091904537181: \"eb33e312-7299-4cef-aaab-5a28ce4dbb1a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -75,7 +81,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3187248
+        "gn:id":3187248,
+        "ovtr:id":"eb33e312-7299-4cef-aaab-5a28ce4dbb1a"
     },
     "wof:country":"HR",
     "wof:geomhash":"bcb114744ca634493a6b663d97e6d8ce",
@@ -88,7 +95,7 @@
         }
     ],
     "wof:id":1259803565,
-    "wof:lastmodified":1566647720,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pavlovac",
     "wof:parent_id":85684737,
     "wof:placetype":"locality",

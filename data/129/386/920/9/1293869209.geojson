@@ -27,6 +27,12 @@
     "lbl:bbox":"15.71556,44.48194,15.75556,44.52194",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8264433378349: \"fb929ff8-216c-41b8-89a2-34d4fbfcd17f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3275131
+        "gn:id":3275131,
+        "ovtr:id":"fb929ff8-216c-41b8-89a2-34d4fbfcd17f"
     },
     "wof:country":"HR",
     "wof:geomhash":"0fc67cb74c01bc80dbde34a560478da7",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1293869209,
-    "wof:lastmodified":1566646888,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dukici",
     "wof:parent_id":85684737,
     "wof:placetype":"locality",

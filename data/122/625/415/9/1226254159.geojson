@@ -27,6 +27,12 @@
     "lbl:bbox":"18.4225,42.45194,18.4625,42.49194",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8454516976161: \"c61bcdf3-3ac4-46d7-a016-03a7bc423bff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3200946
+        "gn:id":3200946,
+        "ovtr:id":"c61bcdf3-3ac4-46d7-a016-03a7bc423bff"
     },
     "wof:country":"HR",
     "wof:geomhash":"7b465ba9c6c62b19ce14b54a75fc8933",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226254159,
-    "wof:lastmodified":1566647805,
+    "wof:lastmodified":1796066469,
     "wof:name":"Durinici",
     "wof:parent_id":85684775,
     "wof:placetype":"locality",

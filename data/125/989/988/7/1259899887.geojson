@@ -26,6 +26,12 @@
     "lbl:bbox":"15.57889,44.60028,15.61889,44.64028",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8972154992730: \"1ef06785-33dd-4ac4-8a48-d174148d63fc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3217505
+        "gn:id":3217505,
+        "ovtr:id":"1ef06785-33dd-4ac4-8a48-d174148d63fc"
     },
     "wof:country":"HR",
     "wof:geomhash":"04a54827bfddb52bf8dc0a8fe30cd3d7",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1259899887,
-    "wof:lastmodified":1566647721,
+    "wof:lastmodified":1796066469,
     "wof:name":"Manita Draga",
     "wof:parent_id":85684737,
     "wof:placetype":"locality",

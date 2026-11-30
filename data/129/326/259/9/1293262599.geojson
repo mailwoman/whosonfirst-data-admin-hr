@@ -26,6 +26,12 @@
     "lbl:bbox":"16.72361,43.535,16.76361,43.575",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8248951726685: \"0e0dd105-e94a-4840-922c-a1561da7e06e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3281873
+        "gn:id":3281873,
+        "ovtr:id":"0e0dd105-e94a-4840-922c-a1561da7e06e"
     },
     "wof:country":"HR",
     "wof:geomhash":"1be334240a01b692b35f52c831f569b0",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1293262599,
-    "wof:lastmodified":1566646882,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ruscic",
     "wof:parent_id":85684781,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"16.67861,43.60111,16.71861,43.64111",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8966960766417: \"9047c4a6-af1d-431f-81ad-b8ae3b2d3110\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3282017
+        "gn:id":3282017,
+        "ovtr:id":"9047c4a6-af1d-431f-81ad-b8ae3b2d3110"
     },
     "wof:country":"HR",
     "wof:geomhash":"cbef6c32ab921e4ef166efcb05243af9",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1243234001,
-    "wof:lastmodified":1566647582,
+    "wof:lastmodified":1796066469,
     "wof:name":"Odrljani",
     "wof:parent_id":85684781,
     "wof:placetype":"locality",

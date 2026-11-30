@@ -46,6 +46,10 @@
             "citation":"GeoNames row 12047515: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12047515"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8135844745953: \"2bd97215-fed7-48c8-a093-814a043c31eb\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12047515
+        "gn:id":12047515,
+        "ovtr:id":"2bd97215-fed7-48c8-a093-814a043c31eb"
     },
     "wof:country":"HR",
     "wof:geomhash":"2b92e132d5e0840ba9d382b363196ca2",
@@ -70,7 +75,7 @@
         }
     ],
     "wof:id":9895028984,
-    "wof:lastmodified":1795932574,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pje\u0161tata",
     "wof:parent_id":85684775,
     "wof:placetype":"locality",

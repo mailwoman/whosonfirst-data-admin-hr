@@ -27,6 +27,12 @@
     "lbl:bbox":"14.01444,45.32972,14.05444,45.36972",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8181856804264: \"42a1085b-da65-46a3-be74-a61364036349\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3204297
+        "gn:id":3204297,
+        "ovtr:id":"42a1085b-da65-46a3-be74-a61364036349"
     },
     "wof:country":"HR",
     "wof:geomhash":"673a5f2dcb074f31b028d9d507e1cb3b",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1243578019,
-    "wof:lastmodified":1566647596,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bencici",
     "wof:parent_id":85684829,
     "wof:placetype":"locality",

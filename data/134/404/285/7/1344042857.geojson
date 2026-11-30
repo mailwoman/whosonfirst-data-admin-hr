@@ -27,6 +27,12 @@
     "lbl:bbox":"15.615,44.62333,15.655,44.66333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8585584052716: \"efeddab5-549a-4413-966e-dad874fce09b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3275536
+        "gn:id":3275536,
+        "ovtr:id":"efeddab5-549a-4413-966e-dad874fce09b"
     },
     "wof:country":"HR",
     "wof:geomhash":"f8c3df99f395d22537495ad14c47e4f2",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1344042857,
-    "wof:lastmodified":1566646734,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ratkovici",
     "wof:parent_id":85684737,
     "wof:placetype":"locality",

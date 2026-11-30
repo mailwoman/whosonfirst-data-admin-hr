@@ -26,6 +26,12 @@
     "lbl:bbox":"16.73194,43.51139,16.77194,43.55139",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8678691406967: \"91ae3f39-c396-4fe7-996f-1145fa66eae9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3279069
+        "gn:id":3279069,
+        "ovtr:id":"91ae3f39-c396-4fe7-996f-1145fa66eae9"
     },
     "wof:country":"HR",
     "wof:geomhash":"988f0dce429c7720d203fd3ef29feb24",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1260153985,
-    "wof:lastmodified":1566647161,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cikota",
     "wof:parent_id":85684781,
     "wof:placetype":"locality",
